@@ -24,7 +24,7 @@
     "sha256": "65beef344c649ef9c39e275bd589c8501d6d4f3667e0734f06deaa4048119660"
   },
   "REFERENCE.md": {
-    "path": "REFERENCE.md",
+    "path": "docs/baseline/REFERENCE.md",
     "sha256": "0311d48fbbcca749e08d6791d779c937931d7c845afc42d5863e869b6d186d71"
   },
   "build.gradle.kts": {

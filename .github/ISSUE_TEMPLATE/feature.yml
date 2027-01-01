@@ -1,18 +1,18 @@
-name: 功能建议
-description: 从一个具体的输入场景开始
+name: 提个建议
+description: 想加什么功能？
 title: '[建议] '
 body:
   - type: textarea
     id: need
     attributes:
       label: 哪一步不顺手？
-      placeholder: 请用虚构场景描述现在的操作和遇到的困难。
+      placeholder: 比如单手打字时够不到哪个键。
     validations:
       required: true
   - type: textarea
     id: idea
     attributes:
-      label: 希望怎样操作？
-      placeholder: 希望的按键、手势、开关或替代方式。
+      label: 你觉得怎么改顺手？
+      placeholder: 说说你想要的效果。
     validations:
       required: true

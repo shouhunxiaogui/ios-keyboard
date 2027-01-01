@@ -1,32 +1,32 @@
-name: 输入或界面异常
-description: 报告候选、布局、听写或兼容性问题
+name: 反馈 bug
+description: 哪里不对，怎么遇到的，跟我说下
 title: '[问题] '
 body:
   - type: markdown
     attributes:
-      value: 只用虚构例句。请勿上传密码、联系人、原始日志或完整聊天截图。敏感问题请阅读 SECURITY.md。
+      value: 截图记得打码，别发密码、验证码和聊天记录。涉及隐私的请私下联系。
   - type: input
     id: device
     attributes:
-      label: 机型、系统及键盘版本
+      label: 什么手机、系统和键盘版本？
       placeholder: Android 15 / by.sss.0101.12.16
     validations:
       required: true
   - type: input
     id: mode
     attributes:
-      label: 输入模式、外观和应用场景
+      label: 用的哪套键盘，在哪个应用里？
       placeholder: 九宫格、iOS 27、便签、竖屏
   - type: textarea
     id: reproduce
     attributes:
-      label: 如何复现？
+      label: 怎么按出来的？
       placeholder: 在空白便签中切到九宫格，依次按 64426……
     validations:
       required: true
   - type: textarea
     id: outcome
     attributes:
-      label: 实际结果和期望结果
+      label: 现在是什么样，正常应该是什么样？
     validations:
       required: true
