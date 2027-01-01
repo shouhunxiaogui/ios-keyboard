@@ -2,21 +2,19 @@
 
 **给习惯了 iPhone 键盘的 Android 用户，一款支持离线拼音和听写的输入法。**
 
+**[直接下载 Android 安装包（已签名 APK，271.5 MiB）](https://github.com/shouhunxiaogui/ios-keyboard/releases/download/by.sss.0101.12.16/ios-keyboard_by.sss.0101.12.16.apk)** · [全部版本](https://github.com/shouhunxiaogui/ios-keyboard/releases)
+
 ![项目插画：输入 ni hao，键盘上点亮对应的五个字母](docs/media/cover.png)
 
 封面为项目插画，不是实机截图。
 
 [使用指南](docs/USAGE.md) · [隐私说明](PRIVACY.md) · [本地构建](docs/BUILD.md) · [代码导航](docs/ARCHITECTURE.md) · [更新记录](CHANGELOG.md)
 
-我想保留的是拿起手机就能盲打的习惯。比如，轻点地球仪换到英文，长按切回九宫格；拼音打到一半，先选好前几个字，剩下的接着选。断网以后，拼音、候选词和听写也应该照常可用。
-
 这款 Android 原生输入法提供经典和液态玻璃两套外观。中文全键盘输入 `nihao`，九宫格按 `64426`，都可以选出「你好」。
 
 **应用名称：去他妈的安卓键盘** · **作者：酷安芷甜** · [酷安主页](https://www.coolapk.com/u/44410258) · [加入 QQ 交流群](https://qm.qq.com/q/O37tmX74wQ)
 
 应用内入口：**键盘设置 → 作者信息 → 酷安主页 / 加入交流群**。
-
-> 这是 `by.sss.0101.12.16` 完整工程。代码、词库、离线语音模型、图像、按键音与本地依赖均已纳入版本管理。构建请看 [本地构建](docs/BUILD.md)。源码公开不代表所有资源可自由再分发。部分第三方素材的再分发权限尚待核实，请查看 [来源与许可](THIRD_PARTY.md)。
 
 ## 两套外观，一套输入习惯
 
