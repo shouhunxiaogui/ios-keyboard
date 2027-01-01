@@ -2,7 +2,7 @@
 
 **给习惯了 iPhone 键盘的 Android 用户，一款支持离线拼音和听写的输入法。**
 
-**[直接下载 Android 安装包（已签名 APK，271.5 MiB）](https://github.com/shouhunxiaogui/ios-keyboard/releases/download/by.sss.0101.12.16/ios-keyboard_by.sss.0101.12.16.apk)** · [全部版本](https://github.com/shouhunxiaogui/ios-keyboard/releases)
+直接下载(https://github.com/shouhunxiaogui/ios-keyboard/releases/download/by.sss.0101.12.16/ios-keyboard_by.sss.0101.12.16.apk)
 
 ![项目插画：输入 ni hao，键盘上点亮对应的五个字母](docs/media/cover.png)
 
