@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="by.sss.shouhunxiaogui.ChoiceTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:19:53.009Z" hostname="localhost" time="0.971">
+  <properties/>
+  <testcase name="morphAtBothEdges" classname="by.sss.shouhunxiaogui.ChoiceTest" time="0.47"/>
+  <testcase name="popupBackdropTracksBothLayers" classname="by.sss.shouhunxiaogui.ChoiceTest" time="0.124"/>
+  <testcase name="belowAtEnd" classname="by.sss.shouhunxiaogui.ChoiceTest" time="0.219"/>
+  <testcase name="keyboardSurfaceIsIndependent" classname="by.sss.shouhunxiaogui.ChoiceTest" time="0.109"/>
+  <testcase name="aboveAndClamped" classname="by.sss.shouhunxiaogui.ChoiceTest" time="0.044"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

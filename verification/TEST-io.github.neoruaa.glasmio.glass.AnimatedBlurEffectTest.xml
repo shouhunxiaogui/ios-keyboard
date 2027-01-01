@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.neoruaa.glasmio.glass.AnimatedBlurEffectTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:20:02.846Z" hostname="localhost" time="0.082">
+  <properties/>
+  <testcase name="shaderUsesUnifiedAxisAndBoundsUniforms" classname="io.github.neoruaa.glasmio.glass.AnimatedBlurEffectTest" time="0.001"/>
+  <testcase name="nonPositiveOrNonFiniteRadiusReturnsNull" classname="io.github.neoruaa.glasmio.glass.AnimatedBlurEffectTest" time="0.025"/>
+  <testcase name="thinFilmUsesBarHeightForRadiusAndKeepsTheSafeAreaAtFullStrength" classname="io.github.neoruaa.glasmio.glass.AnimatedBlurEffectTest" time="0.055"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

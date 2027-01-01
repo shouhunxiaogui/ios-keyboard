@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" tests="39" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:20:21.815Z" hostname="localhost" time="4.129">
+  <properties/>
+  <testcase name="contactFieldUsesOnlyTheExposedNeckAndKeepsBothDetachedContours" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.018"/>
+  <testcase name="bottomDragKeepsTheSameFusionFieldAcrossTheFormerOnePixelCutoff" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.001"/>
+  <testcase name="toolbarContactUsesBottomRowSmoothnessForSeparatedAndMergedActions" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.064"/>
+  <testcase name="nativeToolbarUnionUsesPhysicalOrderAndPreservesIndependentClusters" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.006"/>
+  <testcase name="fusionKeepsTheStationaryMembersCaptureAndOpticalProfile" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.001"/>
+  <testcase name="contactFieldKeepsSubpixelMotionAndExcludesBuriedEdgesAtTheOldSeam" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.007"/>
+  <testcase name="nativeLensLiftKeepsItsSpringFamilyAndReleasesWhileTheValueSettles" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="1.319"/>
+  <testcase name="hiddenMaterialUsesTheInnerHeightThroughoutTheCompactTransition" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.003"/>
+  <testcase name="nativeContactFieldRejectsInvalidGeometryBeforeMutatingOutput" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.013"/>
+  <testcase name="departingTabFollowsThePanelBeforeTheRouteCommitsAndReanchorsOnReturn" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.002"/>
+  <testcase name="previousSegmentedLensSamplesInsideTheOpaquePillInsteadOfItsEdge" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.001"/>
+  <testcase name="incomingTabIsAnchoredIndependentlyOfThePreviouslySelectedKey" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.0"/>
+  <testcase name="nativeContactFieldMatchesEveryOriginalFloatBit" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.509"/>
+  <testcase name="contactFieldReusesLargeStorageAcrossDragFramesAndBuildsEachSnapshotOnce" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.028"/>
+  <testcase name="contactFieldPruningMatchesUnprunedExposedEdges" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.145"/>
+  <testcase name="nativeReleaseRestoresEveryLensStateAfterAnInterruptedSecondPress" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.113"/>
+  <testcase name="adaptiveGlassUsesEnvironmentRangesAndRetainsItsPreviousAppearance" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.04"/>
+  <testcase name="contactFieldReusesIdenticalGeometryAcrossFreshSnapshotsWithoutUploadingAgain" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.033"/>
+  <testcase name="adaptiveMaterialKeepsCompleteEndpointRecipesAndTheirMeasuredSizeClass" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.036"/>
+  <testcase name="nativeFieldUploadPreservesSignedHalfFloatChannels" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.005"/>
+  <testcase name="swappingBetweenRowAndSelectedOverlayPreservesCenterAndSizeDuringDrag" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.001"/>
+  <testcase name="nativeQuickTapCompletesItsMinimumLiftBeforeUnlifting" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.286"/>
+  <testcase name="nativeNavigationSingleElementPreservesItsAffineDistanceAndNormal" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.001"/>
+  <testcase name="nativeToolbarUnionKeepsThreeNodeMergedAndDetachedZeroFields" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.009"/>
+  <testcase name="contactFieldAxisHoistingMatchesEveryOriginalFloatBit" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.287"/>
+  <testcase name="sharedPanelTransformAlignsTheIndicatorAndIconsWithAndWithoutLensAnchoring" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.001"/>
+  <testcase name="demoSamplingBandCrossesTheMaterialBoundaryOnAllFourSides" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.006"/>
+  <testcase name="previousScaledFullHeightSourceKeepsItsTopEdgeOutsideTheSamplingBand" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.0"/>
+  <testcase name="opticalHeadroomRetainsEveryNativeChooserEndpointWithoutDisplayJitter" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.003"/>
+  <testcase name="immediateReleaseAndProgrammaticRetargetUseTheLatestRequestedPosition" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.395"/>
+  <testcase name="queuedDragDeltasKeepTheirFullTargetAndSettledDistance" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.391"/>
+  <testcase name="searchFieldAndCloseButtonJoinAtNativePressSize" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.0"/>
+  <testcase name="queuedDragReversalAndBoundsDoNotReuseAnOldAnimationTarget" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.26"/>
+  <testcase name="nativeNavigationUnionUsesTheRecoveredGapAndGradientTransfer" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.0"/>
+  <testcase name="adaptiveForegroundInterpolatesRolesWithoutChangingTheEnvironmentOrExplicitInk" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.029"/>
+  <testcase name="adaptiveLuminancePublishesSmallThresholdCrossingsAndRejectsInvalidSamples" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.0"/>
+  <testcase name="adaptiveCompletionReuploadsOnlyChangedOrResetEndpointUniforms" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.011"/>
+  <testcase name="segmentedSamplingCrossesTheInnerSourceEdgesForNarrowAndWideSegments" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.057"/>
+  <testcase name="nativeTintMatricesMatchThePhysicalUIKitCoefficients" classname="io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest" time="0.031"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,10 @@
+* -text
+*.aar binary
+*.jar binary
+*.lex binary
+*.so binary
+*.png binary
+*.webp binary
+*.zip binary
+*.wav binary
+*.bin binary

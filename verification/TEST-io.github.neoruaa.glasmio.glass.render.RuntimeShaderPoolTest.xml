@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.neoruaa.glasmio.glass.render.RuntimeShaderPoolTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:20:25.967Z" hostname="localhost" time="0.078">
+  <properties/>
+  <testcase name="detachedScopeProgramsServeTheNextScopeWithoutCompiling" classname="io.github.neoruaa.glasmio.glass.render.RuntimeShaderPoolTest" time="0.044"/>
+  <testcase name="reusedProgramStartsFromZeroUniformsLikeAFreshCompile" classname="io.github.neoruaa.glasmio.glass.render.RuntimeShaderPoolTest" time="0.004"/>
+  <testcase name="unshareableAndMismatchedProgramsAreNeverHandedOut" classname="io.github.neoruaa.glasmio.glass.render.RuntimeShaderPoolTest" time="0.008"/>
+  <testcase name="parsesEveryUniformAndIgnoresComments" classname="io.github.neoruaa.glasmio.glass.render.RuntimeShaderPoolTest" time="0.001"/>
+  <testcase name="rejectsSourcesThatCannotBeResetToFreshState" classname="io.github.neoruaa.glasmio.glass.render.RuntimeShaderPoolTest" time="0.0"/>
+  <testcase name="boundsIdleProgramsPerSourceAndInTotal" classname="io.github.neoruaa.glasmio.glass.render.RuntimeShaderPoolTest" time="0.019"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

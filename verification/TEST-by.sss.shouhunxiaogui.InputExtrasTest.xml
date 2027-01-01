@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="by.sss.shouhunxiaogui.InputExtrasTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:19:56.292Z" hostname="localhost" time="1.194">
+  <properties/>
+  <testcase name="doubleDeleteAndCancellation" classname="by.sss.shouhunxiaogui.InputExtrasTest" time="0.786"/>
+  <testcase name="strokeShapes" classname="by.sss.shouhunxiaogui.InputExtrasTest" time="0.016"/>
+  <testcase name="numberLayouts" classname="by.sss.shouhunxiaogui.InputExtrasTest" time="0.009"/>
+  <testcase name="strokeSequences" classname="by.sss.shouhunxiaogui.InputExtrasTest" time="0.172"/>
+  <testcase name="remixMapping" classname="by.sss.shouhunxiaogui.InputExtrasTest" time="0.007"/>
+  <testcase name="clipsDoNotLearnSecrets" classname="by.sss.shouhunxiaogui.InputExtrasTest" time="0.195"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

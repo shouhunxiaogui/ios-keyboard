@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.neoruaa.glasmio.glass.NavigationContactContourTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:20:21.421Z" hostname="localhost" time="0.067">
+  <properties/>
+  <testcase name="snapshotOwnsItsPackedEdges" classname="io.github.neoruaa.glasmio.glass.NavigationContactContourTest" time="0.006"/>
+  <testcase name="shortEdgesAreDiscardedWithoutDroppingTheRemainingContour" classname="io.github.neoruaa.glasmio.glass.NavigationContactContourTest" time="0.001"/>
+  <testcase name="subThresholdContoursHaveNoEdgesOrInfiniteBounds" classname="io.github.neoruaa.glasmio.glass.NavigationContactContourTest" time="0.0"/>
+  <testcase name="duplicatePointsAndExplicitClosingPointKeepTheSameEdges" classname="io.github.neoruaa.glasmio.glass.NavigationContactContourTest" time="0.0"/>
+  <testcase name="repeatedFractionsSeparateContoursWithoutBridgeEdges" classname="io.github.neoruaa.glasmio.glass.NavigationContactContourTest" time="0.001"/>
+  <testcase name="consecutiveDetachedMovesDoNotConsumeTheNextValidContour" classname="io.github.neoruaa.glasmio.glass.NavigationContactContourTest" time="0.0"/>
+  <testcase name="oppositeWindingsBothPointOutward" classname="io.github.neoruaa.glasmio.glass.NavigationContactContourTest" time="0.001"/>
+  <testcase name="discardedContoursDoNotExpandBoundsOrConnectToTheNextContour" classname="io.github.neoruaa.glasmio.glass.NavigationContactContourTest" time="0.001"/>
+  <testcase name="nativeUnionSeparatesAtTwelvePtBridgesCloserAndAbsorbsContainedDroplet" classname="io.github.neoruaa.glasmio.glass.NavigationContactContourTest" time="0.053"/>
+  <testcase name="degenerateContoursHaveNoEdgesOrBounds" classname="io.github.neoruaa.glasmio.glass.NavigationContactContourTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="by.sss.shouhunxiaogui.KeyboardTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:19:57.503Z" hostname="localhost" time="0.364">
+  <properties/>
+  <testcase name="pad" classname="by.sss.shouhunxiaogui.KeyboardTest" time="0.023"/>
+  <testcase name="letters" classname="by.sss.shouhunxiaogui.KeyboardTest" time="0.026"/>
+  <testcase name="emoji" classname="by.sss.shouhunxiaogui.KeyboardTest" time="0.174"/>
+  <testcase name="exact" classname="by.sss.shouhunxiaogui.KeyboardTest" time="0.012"/>
+  <testcase name="shift" classname="by.sss.shouhunxiaogui.KeyboardTest" time="0.003"/>
+  <testcase name="hideEmoji" classname="by.sss.shouhunxiaogui.KeyboardTest" time="0.048"/>
+  <testcase name="punctuation" classname="by.sss.shouhunxiaogui.KeyboardTest" time="0.03"/>
+  <testcase name="symbolEscape" classname="by.sss.shouhunxiaogui.KeyboardTest" time="0.002"/>
+  <testcase name="segment" classname="by.sss.shouhunxiaogui.KeyboardTest" time="0.03"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

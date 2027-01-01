@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:supportsSwitchingToNextInputMethod="true"
+    android:settingsActivity="by.sss.shouhunxiaogui.MainActivity">
+    <subtype
+        android:isAsciiCapable="true" android:languageTag="en-US" android:imeSubtypeLocale="en_US"
+        android:imeSubtypeMode="keyboard"
+        android:label="@string/subtype_english" />
+    <subtype
+        android:languageTag="zh-CN" android:imeSubtypeLocale="zh_CN"
+        android:imeSubtypeMode="keyboard"
+        android:label="@string/subtype_chinese" />
+</input-method>

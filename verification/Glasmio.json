@@ -1,0 +1,238 @@
+{
+  "commit": "ee1e02054de7e70339ee43f25a3efb5885c18350",
+  "files": {
+    "glasmio-core/src/main/AndroidManifest.xml": "adapted",
+    "glasmio-core/src/main/java/io/github/neoruaa/glasmio/core/GlasmioDisplayCutoutFix.kt": "exact",
+    "glasmio-core/src/main/java/io/github/neoruaa/glasmio/core/GlasmioSafeArea.kt": "exact",
+    "glasmio-core/src/main/java/io/github/neoruaa/glasmio/core/GlasmioTheme.kt": "exact",
+    "glasmio-core/src/main/java/io/github/neoruaa/glasmio/core/GlasmioTypography.kt": "exact",
+    "glasmio-core/src/main/java/io/github/neoruaa/glasmio/core/GlassTokens.kt": "exact",
+    "glasmio-core/src/main/java/io/github/neoruaa/glasmio/core/SwipeBackExclusion.kt": "exact",
+    "glasmio-glass/src/main/AndroidManifest.xml": "adapted",
+    "glasmio-glass/src/main/cpp/CMakeLists.txt": "exact",
+    "glasmio-glass/src/main/cpp/liquid_menu_sdf.cpp": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/AnimatedBlurEffect.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/BottomNavigationContact.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/DampedDragAnimation.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/DetachedBackdropCapture.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/DetachedSharedBackdrop.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/DragGestureInspector.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/GlasmioTopBarEffect.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/GlassBackdrop.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/GlassConvexity.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/GlassDiffusion.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/GlassMaterialSource.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/GlassMorphRenderer.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/GlassShapeClip.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/GlassSurface.kt": "adapted",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/HorizontalControlGesture.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/InteractiveHighlight.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/IosToolbarActionGroup.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/LiquidMenuContour.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/LiquidMenuMorphMotion.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/LiquidMenuMorphSurface.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/LiquidMenuNativeField.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/MenuAnchorGesture.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NativeControlGlass.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NativeControlLens.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NativeControlLensConsumerPool.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NativeControlLensOptics.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NativeGlassCompletion.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NativeGlassMipPyramid.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NavigationContactField.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NavigationContactRefraction.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NavigationDropShadow.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassFilter.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassGeometry.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassMaterial.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassOutlineShape.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassUnionShape.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NavigationIndicatorGeometry.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NavigationInnerShadows.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NavigationMaterialRenderer.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NavigationNativeUnion.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/NavigationShadowLift.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/PressHighlightRenderer.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/ProgressiveBackdropBlur.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/SettledBackdrop.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/SheetBackdropRenderer.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/SidebarGlassFilter.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/StationaryMipTransform.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/AdaptiveGlass.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/Backdrop.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/BackdropEffectScope.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/BackdropLuminance.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/DrawBackdropModifier.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/GlassColorSpace.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/GlassDynamicRange.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/LICENSE-AndroidLiquidGlass.txt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/NOTICE.md": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/Platform.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/RuntimeShader.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/RuntimeShaderCache.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/SamplingPolicy.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/Backdrop.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/CanvasBackdrop.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/CombinedBackdrop.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/EmptyBackdrop.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/LayerBackdrop.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/LayerBackdropModifier.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/SidebarBackgroundExtensionBackdrop.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/Blur.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/ColorFilter.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/Lens.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/RenderEffect.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/Vibrancy.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/Highlight.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/HighlightModifier.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/HighlightStyle.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/NativeGlassEdges.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/NativeVibrantColorMatrix.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/InverseLayerScope.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/LayerRecorder.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/Outline.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/RenderEffect.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/ShapeProvider.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/optics/GlassSdf.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/optics/NativeGlassRefraction.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/shadow/InnerShadow.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/shadow/InnerShadowModifier.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/shadow/Shadow.kt": "exact",
+    "glasmio-glass/src/main/java/io/github/neoruaa/glasmio/glass/render/shadow/ShadowModifier.kt": "exact",
+    "glasmio-glass/src/main/resources/META-INF/Glasmio-Capture-LICENSE.txt": "exact",
+    "glasmio-glass/src/main/resources/META-INF/Glasmio-Capture-NOTICE.txt": "exact"
+  },
+  "native": {
+    "arm64-v8a": "a66efae876129a7c3cab47488090044dea0a14e925caece12b98a6bdbc7b3d91",
+    "armeabi-v7a": "4808f4fd12c6c1fb0252e6461b32b4048ccf0158dd1441aecf8c9178d50256fb",
+    "x86": "8b2c2fc44b7a199b5f925d536e8a141d98f4847776e366eb9e6dee5c23964170",
+    "x86_64": "2d52e8fb0057b8f48551eca1c9d14879be7f17c7b735f6d5d9372e0f0f4aeb31"
+  },
+  "controls": {
+    "glasmio-ui/src/main/java/io/github/neoruaa/glasmio/ui/GlasmioSlider.kt": {
+      "upstream": "5fb916a38ca57c44f28dfdbc1c54ed63dd10d645",
+      "local": "4114377519ec4346c6d7f7a948f46a4a1a7e4301d1cf9617b779f9378b1eddb4"
+    },
+    "glasmio-ui/src/main/java/io/github/neoruaa/glasmio/ui/GlasmioSliderTrackConfiguration.kt": {
+      "upstream": "25f4dfa26acbc6b7d197a67df658bdbec11bddbc",
+      "local": "980431a65975f8e00b004f4478193613d47c681215cd18d017865edf43d283a9"
+    },
+    "glasmio-ui/src/main/java/io/github/neoruaa/glasmio/ui/GlassControls.kt": {
+      "upstream": "068c4e6360402c52b8cdb819d0a1eca385e3bb63",
+      "local": "b7b775d1d6e4ceb7d1fa562aedb652173097d4507d6aa87a696e001d7732320f"
+    },
+    "glasmio-ui/src/main/java/io/github/neoruaa/glasmio/ui/NavigationTabMotion.kt": {
+      "upstream": "0fe8a8c75256cc14c7ac1611788a74ab3274d547",
+      "local": "8eb3c0c51e8f105ffbdd932663922ebc2283b9d9380d08ccfdf49d8c6cc7a831"
+    },
+    "glasmio-ui/src/main/java/io/github/neoruaa/glasmio/ui/IosLoupeMotion.kt": {
+      "upstream": "e90da6ecaa25fbf241c16bbe62e73b9f08e3ced7",
+      "local": "ba848b48ac4a317983e448d3e4dc8db556cd8ee00868315a912eed390c5287b9"
+    },
+    "glasmio-ui/src/main/java/io/github/neoruaa/glasmio/ui/ControlLensOverlay.kt": {
+      "upstream": "c79d3cdc520cb8f3c9b0c94d6b120756775f4643",
+      "local": "07cc38fa70f69c6e1bca506cf37f83342f7951c4ad2974f393be06c5a1784857"
+    },
+    "glasmio-ui/src/main/java/io/github/neoruaa/glasmio/ui/ControlLensBackground.kt": {
+      "upstream": "38e184e73744a2dfecef61756cfe1f78060399a3",
+      "local": "2092494d3fa1f2d9bd9b51f3834496fcded986a82b1238f00964f24de9b00d7e"
+    },
+    "glasmio-ui/src/main/java/io/github/neoruaa/glasmio/ui/IosSheetMotion.kt": {
+      "upstream": "9126c235ef3ca8e605671106b6798b086225ba99",
+      "local": "0c600c898906f8eb03ddca5d7bfe7958b85f236511f5eef40ee66aca970ed5dd"
+    },
+    "glasmio-ui/src/test/java/io/github/neoruaa/glasmio/ui/NavigationTabMotionTest.kt": {
+      "upstream": "c36e2b13ec82d940067b364a02092b0aff9c90f8",
+      "local": "f8c8b54f0c2f81da407c6ea3d9f0286c77c71eb3054ec4f0bf575254149ed411"
+    },
+    "glasmio-ui/src/test/java/io/github/neoruaa/glasmio/ui/SliderScaleTest.kt": {
+      "upstream": "55460056bbca9ad5c50364b92ad51b20efc4b71e",
+      "local": "0687f65de480797d44d6ff5b33f7f717f451934c4b18d1f83cda07bb0c58e16e"
+    }
+  },
+  "menus": {
+    "glasmio-ui/src/main/java/io/github/neoruaa/glasmio/ui/IosMenus.kt": {
+      "upstream": "5f9d260fd733d5e19b3fe532d6f954db444ef850",
+      "local": "e0ce4b1ac80956d826fbf133a054bcd7be470918317e6fa4544f14e1e8a0386b"
+    },
+    "glasmio-ui/src/main/java/io/github/neoruaa/glasmio/ui/MenuPanelMotion.kt": {
+      "upstream": "23db7241244400440e57f80c3a680ec4f46b7c20",
+      "local": "0436bb1ad3c6f4b19fd30c3fffc11a585d755d2585c88386c190def48da515a7"
+    },
+    "glasmio-ui/src/main/java/io/github/neoruaa/glasmio/ui/MenuDragTargets.kt": {
+      "upstream": "81a5423b21bb1295a7fcc63dd3b6db0f10c56e28",
+      "local": "004b6f7f6e990b52561fe1d4169bb983569eabe592cdd938bb273f5cdcd38baf"
+    },
+    "glasmio-ui/src/test/java/io/github/neoruaa/glasmio/ui/MenuPanelMotionTest.kt": {
+      "upstream": "a12528c45761cd64086365b6d97db249c2d39311",
+      "local": "220c77b1439c3b4837658b7130d48f55d6d681650cf2f56aa5a1a6326546f6eb"
+    }
+  },
+  "menuExcerpts": {
+    "glasmio-ui/src/main/java/io/github/neoruaa/glasmio/ui/IosCascadingMenu.kt": "d829c5129691b724385f25bcd02ccef60dfcfef7",
+    "glasmio-ui/src/main/java/io/github/neoruaa/glasmio/ui/IosAnchoredPresentations.kt": "868bb10806c90d54ccabd347c1b227b80a98dba2"
+  },
+  "invocations": {
+    "MaterialChoiceKt": {
+      "GlasmioMenu": true,
+      "GlasmioMenuItem": true,
+      "rememberCrossWindowBackdrop": true
+    },
+    "IosMenusKt": {
+      "LiquidMenuMorphSurface": true,
+      "GlasmioContextMenu": true
+    },
+    "KeySurfaceKt": {
+      "GlassKeyFace": true
+    },
+    "KeyboardCrystalKt": {
+      "nativeFusedControlGlass": true,
+      "drawGlassHighlight": true,
+      "rememberCanvasBackdrop": true
+    },
+    "KeyboardRimKt": {
+      "createRuntimeShaderEffect": true,
+      "glassCornerRadii": true
+    },
+    "LiquidGlassKt": {
+      "boardColor": true,
+      "navigationGlassBackgroundResolved": true,
+      "trackBackdropPosition": true,
+      "KeyboardPlate": true,
+      "keyboardRim": true,
+      "layerBackdrop": true,
+      "lens": true,
+      "PlateResponse": true
+    },
+    "IOSKeyboardService": {
+      "setBackgroundBlurRadius": true,
+      "setFormat": true,
+      "syncAppearance": true
+    },
+    "MaterialSettingsKt": {
+      "GlassKeyFace": true,
+      "resolve": true
+    },
+    "IOSKeyboardKt": {
+      "resolve": true
+    },
+    "Optics": {
+      "regularGlassDiffusionFaceFill": true,
+      "regularGlassDiffusionFillWeights": true
+    },
+    "FrostKt": {
+      "update": true,
+      "clear": true
+    }
+  },
+  "apk": {
+    "entryCount": 195,
+    "missingEntries": [],
+    "addedEntries": [],
+    "assetChanges": [],
+    "tests": 244,
+    "version": "by.sss.0101.12.16",
+    "package": "by.sss.shouhunxiaogui",
+    "sha256": "1579655d426e71a87f7dfe2681af3524a7120bba14a28cfbc7ffc1b727fc8025"
+  }
+}

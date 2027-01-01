@@ -1,0 +1,34 @@
+Glasmio 0.1.8
+Copyright 2026 NEORUAA
+Licensed under the Apache License, Version 2.0.
+https://github.com/NEORUAA/Glasmio
+Commit ee1e02054de7e70339ee43f25a3efb5885c18350
+
+使用 glasmio-core 和 glasmio-glass 的 Kotlin 实现。修改 GlassSurface.kt，为原生内外折射接入强度及深度调节；SfSymbol.kt 只保留工具栏所需状态。包含官方 0.1.8 发行版的四架构原生菜单加速库。未打包示例应用或字体。
+# Third-party notices
+
+Glasmio was extracted from the reusable UI implementation in [MeiloX](https://github.com/NEORUAA/MeiloX). Original Glasmio code is Copyright 2026 NEORUAA and licensed under Apache-2.0. Existing third-party notices in source files remain applicable to those files and portions.
+
+| Project | Use | License |
+| --- | --- | --- |
+| [AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass), Kyant and contributors | Adapted refraction math, interaction utilities, and the `MagnifierContent` optics in `GlasmioMagnifier`, including notices retained in `GlassMorphRenderer`, `NavigationContactRefraction`, `DragGestureInspector`, and `IosMagnifier` | Apache-2.0 |
+| [Backdrop / AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass), Kyant and contributors | Backdrop recording and optical effects | Apache-2.0 |
+| [Capsule](https://github.com/Kyant0/Capsule), Kyant and contributors | Continuous rounded geometry | Apache-2.0 |
+| [Shapes](https://github.com/Kyant0/Shapes), Kyant and contributors | Capsule outlines and shape utilities | Apache-2.0 |
+| [SFCompose](https://github.com/Nevodev/SFCompose), Bill Heitbrink and contributors | Static SF Symbols renderer | Apache-2.0 |
+| [AndroidX](https://android.googlesource.com/platform/frameworks/support), Google and contributors | Compose, Material, lifecycle, activity, vector fallback icons | Apache-2.0 |
+| [Reorderable](https://github.com/Calvin-LL/Reorderable), Calvin Liang and contributors | Drag reordering | Apache-2.0 |
+| [Miuix](https://github.com/compose-miuix-ui/miuix), Miuix contributors | Display-cutout safe-area repair, overscroll physics adapted in `GlasmioOverscrollEffect`, draggable scroll bar, and the Sample's Navigation3 transitions | Apache-2.0 |
+
+The Apache-2.0 license text is included in [licenses/Apache-2.0.txt](licenses/Apache-2.0.txt). Dependencies also retain the notices in their own distributions.
+
+
+# Capture infrastructure attribution
+
+Generic Compose layer recording, coordinate transforms, source composition, effect graph plumbing and the Android shader adapter are adapted from AndroidLiquidGlass 2.0.1, Copyright 2025 Kyant, under Apache License 2.0.
+
+Glasmio changes the package to `io.github.neoruaa.glasmio.glass.render`, uses an Android-only backend, owns capture/resource lifetimes and material integration, and replaces optical rendering with its iOS-derived material implementation. No upstream rounded-rectangle lens or highlight shader is included in this directory's infrastructure port.
+
+The full upstream license is in `LICENSE-AndroidLiquidGlass.txt`. The upstream source archive did not contain a separate NOTICE file. Individual adapted files retain attribution and change notices.
+本版另接入 glasmio-ui 0.1.8（Apache-2.0，Copyright 2026 Glasmio contributors）。GlassControls.kt 保留开关、分段选择器及镜片几何并适配独立设置行；GlasmioSlider.kt 适配本工程 Compose 版本；IosSheetMotion.kt 仅提取边界阻尼函数。ControlLensBackground.kt、ControlLensOverlay.kt、NavigationTabMotion.kt、IosLoupeMotion.kt 和 GlasmioSliderTrackConfiguration.kt 沿用上游算法。所移植控件源码已精简格式与说明。
+本版接入 Glasmio 0.1.8 的 IosMenus.kt、MenuPanelMotion.kt、MenuDragTargets.kt 以及 IosAnchoredPresentations.kt 和 IosCascadingMenu.kt 中配套的弹出参数与类型。保留触发点交接、液态轮廓、菜单光学材质、拖选与回收动画；适配已有图标、着色器预热和 Compose 阴影兼容性，移除未使用的通用选项按钮及源码说明。

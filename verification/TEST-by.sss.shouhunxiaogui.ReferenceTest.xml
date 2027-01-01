@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="by.sss.shouhunxiaogui.ReferenceTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:19:58.792Z" hostname="localhost" time="0.034">
+  <properties/>
+  <testcase name="movieBounds" classname="by.sss.shouhunxiaogui.ReferenceTest" time="0.002"/>
+  <testcase name="comparison" classname="by.sss.shouhunxiaogui.ReferenceTest" time="0.001"/>
+  <testcase name="presets" classname="by.sss.shouhunxiaogui.ReferenceTest" time="0.004"/>
+  <testcase name="initials" classname="by.sss.shouhunxiaogui.ReferenceTest" time="0.008"/>
+  <testcase name="spaceWidth" classname="by.sss.shouhunxiaogui.ReferenceTest" time="0.002"/>
+  <testcase name="screenshotBounds" classname="by.sss.shouhunxiaogui.ReferenceTest" time="0.013"/>
+  <testcase name="keyPositions" classname="by.sss.shouhunxiaogui.ReferenceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

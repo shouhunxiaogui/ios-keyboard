@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="by.sss.shouhunxiaogui.LiquidTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:19:57.903Z" hostname="localhost" time="0.534">
+  <properties/>
+  <testcase name="individualDeleteAndRefresh" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.016"/>
+  <testcase name="topCornersMatchTheShader" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.189"/>
+  <testcase name="noFixedBackdropAfterUpgrade" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.024"/>
+  <testcase name="zeroTintKeepsGlass" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.001"/>
+  <testcase name="opticsAndCaps" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.025"/>
+  <testcase name="independentMenusAndFinish" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.003"/>
+  <testcase name="referenceKeyLuminance" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.0"/>
+  <testcase name="tuningLimits" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.002"/>
+  <testcase name="reference402" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.037"/>
+  <testcase name="reference440" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.002"/>
+  <testcase name="keyboardAndPreviewUseFusedGlass" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.044"/>
+  <testcase name="blurAndKeyLimits" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.008"/>
+  <testcase name="sizeAndLandscape" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.001"/>
+  <testcase name="plateAndLegacyIsolation" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.007"/>
+  <testcase name="realMaterialModes" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.053"/>
+  <testcase name="layerSamplingOrder" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.004"/>
+  <testcase name="nativeControlIntegration" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.015"/>
+  <testcase name="notices" classname="by.sss.shouhunxiaogui.LiquidTest" time="0.08"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

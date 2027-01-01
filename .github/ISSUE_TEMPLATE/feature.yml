@@ -1,0 +1,18 @@
+name: 功能建议
+description: 从一个具体的输入场景开始
+title: '[建议] '
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: 哪一步不顺手？
+      placeholder: 请用虚构场景描述现在的操作和遇到的困难。
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 希望怎样操作？
+      placeholder: 希望的按键、手势、开关或替代方式。
+    validations:
+      required: true

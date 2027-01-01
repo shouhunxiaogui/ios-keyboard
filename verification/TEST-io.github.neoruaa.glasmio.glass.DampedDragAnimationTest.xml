@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.neoruaa.glasmio.glass.DampedDragAnimationTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:20:02.952Z" hostname="localhost" time="0.676">
+  <properties/>
+  <testcase name="programmaticAnimateWithoutPressDoesNotQueueIdleReleaseThatClobbersNextPress" classname="io.github.neoruaa.glasmio.glass.DampedDragAnimationTest" time="0.676"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.neoruaa.glasmio.ui.SliderScaleTest" tests="21" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:20:26.214Z" hostname="localhost" time="0.203">
+  <properties/>
+  <testcase name="continuousTickMagnetLeavesIntermediateValuesReachable" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.019"/>
+  <testcase name="discretePresentationMovesInsideTheSelectedStopWithoutChangingTheValue" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.002"/>
+  <testcase name="endpointSymbolsFollowBothFluidTrackEdgesOnlyAfterPresentationOverrunsTheTrack" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.004"/>
+  <testcase name="irregularTicksUseNormalizedPositionsAndRespectNonTickEndpoints" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.009"/>
+  <testcase name="lensCenterFollowsTheStretchedTrackAtBothLimits" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.0"/>
+  <testcase name="continuousTrackingReportsIntermediatePercentagesAndClampsOnlyOverdrag" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.094"/>
+  <testcase name="fillReachesEveryInteriorTickAndBothTrackEnds" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.001"/>
+  <testcase name="symbolsTranslateByTheExactDisplacementOfTheirTrackEdges" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.002"/>
+  <testcase name="fillTransitionsContinuouslyAcrossTheOuterTwoPercentWithOrWithoutTicks" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.002"/>
+  <testcase name="fastReleaseProjectsToANeighboringStopWhileSlowReleaseUsesTheFingerPosition" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.0"/>
+  <testcase name="restingAndRegrabbedValuesUseTheSameFillPositionNearBothEnds" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.003"/>
+  <testcase name="denseStopsMatchNearestSelectionAndTieBreakTowardLowerValues" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.033"/>
+  <testcase name="overdragExtendsTheTrackItselfAndCompressesItsThickness" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.001"/>
+  <testcase name="endpointStretchIsSymmetricAndDoesNotChangeTheRestingLens" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.002"/>
+  <testcase name="onlyEnteringAnActualEndpointBouncesItsSymbol" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.016"/>
+  <testcase name="thumbHitExcludesTrackAndRoundedCorners" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.001"/>
+  <testcase name="barProgressIsContinuousThroughBothOuterSegmentsAndTheMiddleDetent" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.0"/>
+  <testcase name="untickedFillReachesThePhysicalTrackEdgesAtTheValueLimits" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.0"/>
+  <testcase name="accessibilityRetainsValueSemanticsForEvenStopsAndAdvancesAcrossTwoStops" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.004"/>
+  <testcase name="magneticFillMovesWithinTheWindowAtMiddleAndEndpointTicks" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.0"/>
+  <testcase name="clippedTracksUseTheSameStopsForTouchKeysAndAccessibility" classname="io.github.neoruaa.glasmio.ui.SliderScaleTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

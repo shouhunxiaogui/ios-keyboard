@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="by.sss.shouhunxiaogui.SessionTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:19:58.841Z" hostname="localhost" time="3.977">
+  <properties/>
+  <testcase name="partialAndContinue" classname="by.sss.shouhunxiaogui.SessionTest" time="0.622"/>
+  <testcase name="nineSplitAndErase" classname="by.sss.shouhunxiaogui.SessionTest" time="0.308"/>
+  <testcase name="existingSearchAndClear" classname="by.sss.shouhunxiaogui.SessionTest" time="0.394"/>
+  <testcase name="fastTyping" classname="by.sss.shouhunxiaogui.SessionTest" time="0.894"/>
+  <testcase name="nineTyping" classname="by.sss.shouhunxiaogui.SessionTest" time="0.497"/>
+  <testcase name="rapidDeleteComposition" classname="by.sss.shouhunxiaogui.SessionTest" time="0.122"/>
+  <testcase name="gesturesAndPrivacy" classname="by.sss.shouhunxiaogui.SessionTest" time="0.124"/>
+  <testcase name="wetypeTypingAndLearning" classname="by.sss.shouhunxiaogui.SessionTest" time="0.215"/>
+  <testcase name="passwordIsolation" classname="by.sss.shouhunxiaogui.SessionTest" time="0.13"/>
+  <testcase name="movieCandidates" classname="by.sss.shouhunxiaogui.SessionTest" time="0.258"/>
+  <testcase name="vivoLauncherSearch" classname="by.sss.shouhunxiaogui.SessionTest" time="0.198"/>
+  <testcase name="switchFieldWhileBusy" classname="by.sss.shouhunxiaogui.SessionTest" time="0.211"/>
+  <system-out><![CDATA[nihao 64426 nihao [Choice(word=你好, used=5, emoji=false), Choice(word=]]>&#x1f44b;<![CDATA[, used=5, emoji=true), Choice(word=你敢, used=5, emoji=false), Choice(word=你搞, used=5, emoji=false), Choice(word=蜜柑, used=5, emoji=false), Choice(word=米糕, used=5, emoji=false), Choice(word=拟好, used=5, emoji=false)]
+zhongguo 94664486 zhongguo [Choice(word=中国, used=8, emoji=false), Choice(word=]]>&#x1f1e8;<![CDATA[]]>&#x1f1f3;<![CDATA[, used=8, emoji=true), Choice(word=中火, used=8, emoji=false), Choice(word=凶魂, used=8, emoji=false), Choice(word=雄浑, used=8, emoji=false), Choice(word=忠魂, used=8, emoji=false), Choice(word=重活, used=8, emoji=false)]
+qunzi 78694 suoyi [Choice(word=所以, used=5, emoji=false), Choice(word=孙子, used=5, emoji=false), Choice(word=裙子, used=5, emoji=false), Choice(word=]]>&#x1f457;<![CDATA[, used=5, emoji=true), Choice(word=损益, used=5, emoji=false), Choice(word=若以, used=5, emoji=false), Choice(word=所系, used=5, emoji=false)]
+woaini 962464 woaini [Choice(word=我爱你, used=6, emoji=false), Choice(word=]]>&#x1f970;<![CDATA[, used=6, emoji=true), Choice(word=我并, used=6, emoji=false), Choice(word=我比你, used=6, emoji=false), Choice(word=卧病, used=6, emoji=false), Choice(word=我爱, used=4, emoji=false), Choice(word=我, used=2, emoji=false)]
+xiexie 943943 xiexie [Choice(word=谢谢, used=6, emoji=false), Choice(word=]]>&#x1f64f;<![CDATA[, used=6, emoji=true), Choice(word=这些, used=6, emoji=false), Choice(word=写着, used=6, emoji=false), Choice(word=写写, used=6, emoji=false), Choice(word=歇着, used=6, emoji=false), Choice(word=斜着, used=6, emoji=false)]
+pingguo 7464486 pingguo [Choice(word=苹果, used=7, emoji=false), Choice(word=]]>&#x1f34e;<![CDATA[, used=7, emoji=true), Choice(word=请过, used=7, emoji=false), Choice(word=青果, used=7, emoji=false), Choice(word=清火, used=7, emoji=false), Choice(word=倾国, used=7, emoji=false), Choice(word=评过, used=7, emoji=false)]
+nihaozhongguo 6442694664486 nihaozhongguo [Choice(word=你好中国, used=13, emoji=false), Choice(word=你好, used=5, emoji=false), Choice(word=你, used=2, emoji=false), Choice(word=米, used=2, emoji=false), Choice(word=你好凶, used=10, emoji=false), Choice(word=你敢, used=5, emoji=false), Choice(word=6442694664486, used=13, emoji=false)]
+qunzi [Choice(word=裙子, used=5, emoji=false), Choice(word=]]>&#x1f457;<![CDATA[, used=5, emoji=true), Choice(word=裙子底下, used=5, emoji=false), Choice(word=裙子的, used=5, emoji=false), Choice(word=裙子了, used=5, emoji=false), Choice(word=裙子啊, used=5, emoji=false), Choice(word=qunzi, used=5, emoji=false), Choice(word=裙子吗, used=5, emoji=false), Choice(word=群, used=3, emoji=false), Choice(word=裙, used=3, emoji=false)]
+pingguo [Choice(word=苹果, used=7, emoji=false), Choice(word=]]>&#x1f34e;<![CDATA[, used=7, emoji=true), Choice(word=评过, used=7, emoji=false), Choice(word=平果, used=7, emoji=false), Choice(word=苹果电脑, used=7, emoji=false), Choice(word=评估, used=6, emoji=false), Choice(word=pingguo, used=7, emoji=false), Choice(word=苹果公司, used=7, emoji=false), Choice(word=苹果机, used=7, emoji=false), Choice(word=平谷, used=6, emoji=false)]
+kaixin [Choice(word=开心, used=6, emoji=false), Choice(word=]]>&#x1f604;<![CDATA[, used=6, emoji=true), Choice(word=开心的, used=6, emoji=false), Choice(word=开行, used=6, emoji=false), Choice(word=开心果, used=6, emoji=false), Choice(word=开心就好, used=6, emoji=false), Choice(word=kaixin, used=6, emoji=false), Choice(word=开心地, used=6, emoji=false), Choice(word=开心啊, used=6, emoji=false), Choice(word=开席, used=5, emoji=false)]
+maomi [Choice(word=猫咪, used=5, emoji=false), Choice(word=]]>&#x1f431;<![CDATA[, used=5, emoji=true), Choice(word=茂密, used=5, emoji=false), Choice(word=冒名顶替, used=5, emoji=false), Choice(word=毛面, used=5, emoji=false), Choice(word=冒名, used=5, emoji=false), Choice(word=maomi, used=5, emoji=false), Choice(word=茂名石化, used=5, emoji=false), Choice(word=猫咪森林, used=5, emoji=false), Choice(word=猫咪包, used=5, emoji=false)]
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

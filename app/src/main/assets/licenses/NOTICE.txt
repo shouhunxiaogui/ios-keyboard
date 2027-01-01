@@ -1,0 +1,5 @@
+Vosk Android 0.3.75, Vosk Chinese small 0.22 and US English small 0.15, Alpha Cephei. Apache License 2.0. https://alphacephei.com/vosk/models
+JNA 5.18.1 under Apache License 2.0. https://github.com/java-native-access/jna
+The independent Ice dictionary (ice.lex) is a modified data distribution of iDvel/rime-ice cn_dicts/base.dict.yaml, version 2026-12-12, GPL-3.0-only. Converted to weighted indices for prefixes, initials and phrase completions. Source, attribution, license and conversion program are provided in dictionary-source in the accompanying source archive. https://github.com/iDvel/rime-ice
+Supplemental Chinese headwords: user-supplied Miku 输入法_Miku！.apk, assets/config/beta/bwcn.bin. Converted to wetype.lex; scoring, phonetics and predictions are local implementations. No Tencent executable or user history is loaded.
+Audio: begin_record.caf and end_record.caf, system sound archive https://github.com/extratone/iOSSystemSounds, PCM repackaged as WAV. Original materials remain subject to their respective rights.

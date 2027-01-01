@@ -1,0 +1,1258 @@
+{
+  "LICENSES/Apache-2.0.txt": {
+    "path": "LICENSES/Apache-2.0.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "LICENSES/Glasmio-NOTICE.txt": {
+    "path": "LICENSES/Glasmio-NOTICE.txt",
+    "sha256": "d3070bcea6e7827894514739f0c51208952d2f4ba1ac88acd54ab081342fc706"
+  },
+  ".gitignore": {
+    "path": "docs/baseline/.gitignore",
+    "sha256": "9c8db52985e5456a85e490b6d799ac3222704d7e42c773e31ad032b034c300bd"
+  },
+  "gradlew": {
+    "path": "gradlew",
+    "sha256": "63135287117a1e6d12c84580f1f49c61d1ba02218ecd28660605e97f976e7d65"
+  },
+  "gradlew.bat": {
+    "path": "gradlew.bat",
+    "sha256": "c46a27c79007746de5922b17abb6230d64ad8b1ba3ad1585ee5c6543c2a9b129"
+  },
+  "README.md": {
+    "path": "docs/baseline/README.md",
+    "sha256": "65beef344c649ef9c39e275bd589c8501d6d4f3667e0734f06deaa4048119660"
+  },
+  "REFERENCE.md": {
+    "path": "REFERENCE.md",
+    "sha256": "0311d48fbbcca749e08d6791d779c937931d7c845afc42d5863e869b6d186d71"
+  },
+  "build.gradle.kts": {
+    "path": "build.gradle.kts",
+    "sha256": "e5531f277ccc9d892e70e9a6ff7c49b951d8e0d0789b0d47e01412d61df6575e"
+  },
+  "settings.gradle.kts": {
+    "path": "docs/baseline/settings.gradle.kts",
+    "sha256": "2ce80d1909411e9a44b1a82ee7435533df77c71b78ed748b8c708e3cfd86ffb4"
+  },
+  "gradle.properties": {
+    "path": "docs/baseline/gradle.properties",
+    "sha256": "4df89aed387cc45df8fe1c7a664c5a5a54b3ddb8aef7a72055ef29308faf296d"
+  },
+  "setup_android_env.sh": {
+    "path": "setup_android_env.sh",
+    "sha256": "603147cbab1856339647987cace95d69b16758df9ea95c0dd276224dc1fccdaf"
+  },
+  "gradle/libs.versions.toml": {
+    "path": "gradle/libs.versions.toml",
+    "sha256": "6845597a0db1e4fca8b5d7662021712ef6f098c51f14ad9fc25e32ac294be8c8"
+  },
+  "gradle/wrapper/gradle-wrapper.jar": {
+    "path": "docs/baseline/gradle/wrapper/gradle-wrapper.jar",
+    "sha256": "e996d452d2645e70c01c11143ca2d3742734a28da2bf61f25c82bdc288c9e637"
+  },
+  "gradle/wrapper/gradle-wrapper.properties": {
+    "path": "docs/baseline/gradle/wrapper/gradle-wrapper.properties",
+    "sha256": "90c7e9ca6ad477055f708bd33680be6ac352def420a098e242df4b0f076db5bc"
+  },
+  "dictionary-source/COPYING": {
+    "path": "dictionary-source/COPYING",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "dictionary-source/base.dict.yaml": {
+    "path": "dictionary-source/base.dict.yaml",
+    "sha256": "e8e00d7c55c0e3df7487e2750595d8c0c6ad50fff70297c6c3a345595928eae8"
+  },
+  "dictionary-source/compile.py": {
+    "path": "dictionary-source/compile.py",
+    "sha256": "461cbe8c27faca36e8778688c06380460e746d5ca0f139a093a5aec218d57b6c"
+  },
+  "dictionary-source/nine.py": {
+    "path": "dictionary-source/nine.py",
+    "sha256": "db7fdcfd27ad22aa8f05192c9188081ca5d8f466f0367867e7f6392a5f845e7b"
+  },
+  "dictionary-source/stroke.LICENSE": {
+    "path": "dictionary-source/stroke.LICENSE",
+    "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+  },
+  "dictionary-source/stroke.dict.yaml": {
+    "path": "dictionary-source/stroke.dict.yaml",
+    "sha256": "b3e93dce89c185f45c3d6e189b86b3a8626913352cc85e1094c786579a665791"
+  },
+  "dictionary-source/strokes.py": {
+    "path": "dictionary-source/strokes.py",
+    "sha256": "2fc142c292d2dca588a01114f2a6464f56e198565bff08a71be3ad281a83d198"
+  },
+  "dictionary-source/upstream.md": {
+    "path": "dictionary-source/upstream.md",
+    "sha256": "a63f11706bf46a26556b0d557e464dfe79f97136776c207eb976dd8bff0c2a2a"
+  },
+  "dictionary-source/wetype.json": {
+    "path": "dictionary-source/wetype.json",
+    "sha256": "ad411123ea9bf32efec60b51b437be863d34c1a97391e15799fa42f073faae1f"
+  },
+  "dictionary-source/wetype.py": {
+    "path": "dictionary-source/wetype.py",
+    "sha256": "a7457008b6e3b8ebfcfce9f21a041ac39eefd648472b9b3619676ac525a1c987"
+  },
+  "tools/aapt2/aapt2-arm64-v8a": {
+    "path": "tools/aapt2/aapt2-arm64-v8a",
+    "sha256": "e5b5ff7f0d4f6ecd7fa5d05d77fed3f09f6f1bf80f078b8aada82bc578848561"
+  },
+  "tools/data.sha256": {
+    "path": "tools/data.sha256",
+    "sha256": "85c5337d0ba5d2db2644e50912f3129db9fd394b04c2854eb812cb53c3f591e1"
+  },
+  "tools/deliver.py": {
+    "path": "tools/deliver.py",
+    "sha256": "8d8230562432b40b7fca83a3386b3c9413a14dae92b0d10ed3072a4dd2fed87d"
+  },
+  "tools/feedback.py": {
+    "path": "tools/feedback.py",
+    "sha256": "3c98eaf280f6ed907006474fd0ac5b0bbd87c156a327a822226717837676b024"
+  },
+  "tools/lexicon.py": {
+    "path": "tools/lexicon.py",
+    "sha256": "9a0dc594cb7ee955544e809b0e0617318e59f2d853f78ea3b07093049608a065"
+  },
+  "tools/remix/BlurCompat.smali": {
+    "path": "tools/remix/BlurCompat.smali",
+    "sha256": "bc913fc50279ad3e73520d8375a0752f05d64d8b51c6f8b13cec56a06c703cfe"
+  },
+  "tools/remix/EmojiText.smali": {
+    "path": "tools/remix/EmojiText.smali",
+    "sha256": "9b306b5e604f28562cec2cec8d1de2dd6e639d9ffc29104bfa6de0ffa59838a4"
+  },
+  "tools/remix/KeyAlign.smali": {
+    "path": "tools/remix/KeyAlign.smali",
+    "sha256": "70e2d6df7a85978ec2c8c475f948f61b5673e055c7a29c84aca7dafe3779add3"
+  },
+  "tools/remix/KeySound.smali": {
+    "path": "tools/remix/KeySound.smali",
+    "sha256": "8bd638f16f5a12653b33c17eb37f28639b69bd2d1c9709cb3beded586547ee27"
+  },
+  "tools/remix/SwipeFrameLayout$1.smali": {
+    "path": "tools/remix/SwipeFrameLayout$1.smali",
+    "sha256": "06b16bef2c94f4a223bcd314f9e4f144503463ce07ef1201cee10309b807a2c3"
+  },
+  "tools/remix/SwipeFrameLayout.smali": {
+    "path": "tools/remix/SwipeFrameLayout.smali",
+    "sha256": "4d6957aeba37b42e99f389af53ac1b4ca7131c8dd82f963d09906e47281ad5f4"
+  },
+  "tools/taps/action.wav": {
+    "path": "tools/taps/action.wav",
+    "sha256": "16868fa3338080d520fd15abc83ff4c971378ccaace0b1c3c83be10aa6715305"
+  },
+  "tools/taps/erase.wav": {
+    "path": "tools/taps/erase.wav",
+    "sha256": "f85352cd8a0a492e7191f72ac5ccc25fd18dc0b70e6112883a7886e6da95dbd5"
+  },
+  "tools/taps/letter.wav": {
+    "path": "tools/taps/letter.wav",
+    "sha256": "409ec4ab79f47b7494a92e3c75b1588621d05e63b9464b484f8a9a99afb881d9"
+  },
+  "tools/taps/mode.wav": {
+    "path": "tools/taps/mode.wav",
+    "sha256": "2b2020456796829d1ad73eb0b60b3d9607a74f9df35262af403c12e1b328c206"
+  },
+  "tools/tune.py": {
+    "path": "tools/tune.py",
+    "sha256": "c9c39261d2f10734e77b42b2290a86ab1ca8c600399a208b1c1ccaea49ed80cd"
+  },
+  "tools/voice_cues.py": {
+    "path": "tools/voice_cues.py",
+    "sha256": "7dc0a5f2450e1c215a9a78408ef7cd84b2746dbb466fe129430722cdeb35fdb2"
+  },
+  "app/src/main/AndroidManifest.xml": {
+    "path": "app/src/main/AndroidManifest.xml",
+    "sha256": "4ed50ec89051aab4880ada4266e0412a936f5412d6568943c8ee3bae469e78c0"
+  },
+  "app/src/main/assets/emoji.tsv": {
+    "path": "app/src/main/assets/emoji.tsv",
+    "sha256": "94adbc7d5c3ed4720cfb43a4e5bc85a258b73f982bc59e1ecdfecf65de9db592"
+  },
+  "app/src/main/assets/ice.lex": {
+    "path": "app/src/main/assets/ice.lex",
+    "sha256": "c313eca8d4cbd5d1ada302a2a04613acac404ab2234b379a03fbd7d3b44b0d92"
+  },
+  "app/src/main/assets/licenses/Glasmio-Apache-2.0.txt": {
+    "path": "app/src/main/assets/licenses/Glasmio-Apache-2.0.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "app/src/main/assets/licenses/Glasmio-NOTICE.txt": {
+    "path": "app/src/main/assets/licenses/Glasmio-NOTICE.txt",
+    "sha256": "d3070bcea6e7827894514739f0c51208952d2f4ba1ac88acd54ab081342fc706"
+  },
+  "app/src/main/assets/licenses/JNA.txt": {
+    "path": "app/src/main/assets/licenses/JNA.txt",
+    "sha256": "07c938b23950ab7d47a24ef35f9f5da3a05ae164278dc959ad6994135ed59ff1"
+  },
+  "app/src/main/assets/licenses/LICENSE-AndroidLiquidGlass.txt": {
+    "path": "app/src/main/assets/licenses/LICENSE-AndroidLiquidGlass.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "app/src/main/assets/licenses/NOTICE.txt": {
+    "path": "app/src/main/assets/licenses/NOTICE.txt",
+    "sha256": "1cbbee5d14f131ec6b587b21bbebf640a088141dc6a2835d3b9b5eb5b6a8bd5a"
+  },
+  "app/src/main/assets/licenses/RimeIce-GPL3.txt": {
+    "path": "app/src/main/assets/licenses/RimeIce-GPL3.txt",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "app/src/main/assets/licenses/Vosk-Apache2.txt": {
+    "path": "app/src/main/assets/licenses/Vosk-Apache2.txt",
+    "sha256": "bb618af833c817ab01c1564bd3ec75ba4b4f9cf30910a4a2168e30a674ee8cc6"
+  },
+  "app/src/main/assets/licenses/jlicense.txt": {
+    "path": "app/src/main/assets/licenses/jlicense.txt",
+    "sha256": "18ba0984839f85853b29fadaf992f7dba8fd0ca0fbeae34de2b8735222dc7a37"
+  },
+  "app/src/main/assets/licenses/phrases-license.txt": {
+    "path": "app/src/main/assets/licenses/phrases-license.txt",
+    "sha256": "89ac55df747e4776088c3e77531ef61b973a1a59dd8e6a4548a58996da9a4f70"
+  },
+  "app/src/main/assets/licenses/pinyinlicense.txt": {
+    "path": "app/src/main/assets/licenses/pinyinlicense.txt",
+    "sha256": "9c048697be2502a16e8bcb282d5d465a07295b2def0ffb05a269c5d39dbe1586"
+  },
+  "app/src/main/assets/licenses/rime-stroke.LICENSE": {
+    "path": "app/src/main/assets/licenses/rime-stroke.LICENSE",
+    "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+  },
+  "app/src/main/assets/licenses/rime-stroke.txt": {
+    "path": "app/src/main/assets/licenses/rime-stroke.txt",
+    "sha256": "f6dd680b7e451c9b2e55a9f02ae42be6e6e784d1c6d64dd494f53424c99e6ac5"
+  },
+  "app/src/main/assets/licenses/unicode-license.txt": {
+    "path": "app/src/main/assets/licenses/unicode-license.txt",
+    "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96"
+  },
+  "app/src/main/assets/nine.lex": {
+    "path": "app/src/main/assets/nine.lex",
+    "sha256": "69b8894b48fdf622233d094b41728a20ef0de7f601ac2986b515b61fcf8f9e93"
+  },
+  "app/src/main/assets/pinyin.bin": {
+    "path": "app/src/main/assets/pinyin.bin",
+    "sha256": "8a0f45004110a655762024ec697ae7480b402dd0a1da1fb153be725989cb3bdc"
+  },
+  "app/src/main/assets/stroke.lex": {
+    "path": "app/src/main/assets/stroke.lex",
+    "sha256": "0ac004a7150ea8a1225b8e9501a32f052a7a9ada5f36de21a29d4d2731e3a07b"
+  },
+  "app/src/main/assets/swipe_words.txt": {
+    "path": "app/src/main/assets/swipe_words.txt",
+    "sha256": "12fd93c39aca1547c7f45f0385f7c467934e2528b90c1bba112a5da0291537cf"
+  },
+  "app/src/main/assets/swipe_words_zh.txt": {
+    "path": "app/src/main/assets/swipe_words_zh.txt",
+    "sha256": "d3e20b5d49fd31c3449390d08df67371528b6e606c062e0b61901af8fd6e8c3b"
+  },
+  "app/src/main/assets/voice/cn.zip": {
+    "path": "app/src/main/assets/voice/cn.zip",
+    "sha256": "3af8b0e7e0f835ae9d414ce5df580237a3cfb08d586c9fbbb0f7ff29ad5b14ba"
+  },
+  "app/src/main/assets/voice/en.zip": {
+    "path": "app/src/main/assets/voice/en.zip",
+    "sha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
+  },
+  "app/src/main/assets/wetype.lex": {
+    "path": "app/src/main/assets/wetype.lex",
+    "sha256": "744d823a1ba2cce4f4923ca70e17c56893a6e6093b05598e8c24aca8897ee355"
+  },
+  "app/src/main/cpp/CMakeLists.txt": {
+    "path": "app/src/main/cpp/CMakeLists.txt",
+    "sha256": "fc38d7a43eadbc41d66aa7f156c225793cfd7c62256f9a4369458375d043d70e"
+  },
+  "app/src/main/cpp/liquid_menu_sdf.cpp": {
+    "path": "app/src/main/cpp/liquid_menu_sdf.cpp",
+    "sha256": "87272a09a153715d4e0dead12a133fb7dac58662a9ac38caba5ad7e709a0af44"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/CandidateManager.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/CandidateManager.kt",
+    "sha256": "66b3ff0623f6266dd836eb4be70d2f09388a8be178860a6df7c883eea3221067"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/Candidates.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/Candidates.kt",
+    "sha256": "5b2d1fc6c920dbd31b8ac6f9d5f46a6e560bc6a57ceef3822e155f50e4b3657a"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/Dictation.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/Dictation.kt",
+    "sha256": "ba6e1dcebac51491ffc7ea7eea406002a75d2b60b745e79f2e98e288de45e866"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/Editing.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/Editing.kt",
+    "sha256": "ba515a81cdcf46b4a3f51c26529b2ad7fc1017b2ab5a3f505bbdfa67492b90c2"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/EditorHost.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/EditorHost.kt",
+    "sha256": "ca975fe03f74889374666aee9a9314d4e536043f0f598cf678ae8bc7d06ee28d"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/EmojiCatalog.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/EmojiCatalog.kt",
+    "sha256": "95616606208887d18380e7a58fbc3338081c29f4a90f9635dc4905a20fae2921"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/EmojiHints.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/EmojiHints.kt",
+    "sha256": "724929e3143d4defcaa0430e8901b07f7f8e17ed9808f7ba3840d237de2a780d"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/EmojiPanel.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/EmojiPanel.kt",
+    "sha256": "858c986c19755094f411aca068692ef6923297de5d7a8af7b9e70bf35de91d17"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/FooterKeys.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/FooterKeys.kt",
+    "sha256": "e4b57b6948e30fe16306c10f61996118367b01dacbb226dd2db0ffeb0e03078f"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/Frost.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/Frost.kt",
+    "sha256": "a21469f10c29e58ba6d22192ee4f931bbb8c6dd9f87467b42630a2722e6b3ad8"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/GlassOptics.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/GlassOptics.kt",
+    "sha256": "a0da0f0cda4e07cf4a7b3b86454ef65892233bc3f6da7010e4af7302f2c81887"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/IOSKeyboard.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/IOSKeyboard.kt",
+    "sha256": "9abd1bf835dcac09045bb3be73df9e088bc9ab5be0154f600a0bf6751f783a25"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/IOSKeyboardService.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/IOSKeyboardService.kt",
+    "sha256": "cf5ba55c7b6b9f4eaa43882d40a481cb364cfb8513c0257c44727cb500eca66e"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/KeyFeedback.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/KeyFeedback.kt",
+    "sha256": "568624b2bd9c65995048964f01487e639fe460ae570e672f79cf086ea64349e4"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/KeySurface.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/KeySurface.kt",
+    "sha256": "56ba5efc03a080e7df5608d6b2fc037116cb637fb4470c30e724467ad8722d6d"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/KeyboardCrystal.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/KeyboardCrystal.kt",
+    "sha256": "9a67e9674ee9ebd132d4d88a369e322c6b4ce780aa9f5cf80b9c25ae406a8e8c"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/KeyboardInput.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/KeyboardInput.kt",
+    "sha256": "110e56be4cf4d34a447b3ef4c538a2535457255bca0e9fc559bcbdd520097fd0"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/KeyboardLayout.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/KeyboardLayout.kt",
+    "sha256": "ec6fcfc6977c245d7a8379d82460bfdcd858fefb2ceb9d31e9dcb789e64e2d54"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/KeyboardPrefs.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/KeyboardPrefs.kt",
+    "sha256": "eb0ceded8607e4510ae79c03746dd4e9c1ddc52ca4b28a7f481069a3ee714238"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/KeyboardRim.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/KeyboardRim.kt",
+    "sha256": "766b5bfcfe9592bd3dd87f2c0b42fbeb5d7c072412f36fb387279a5fd28410a2"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/LiquidGlass.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/LiquidGlass.kt",
+    "sha256": "0735a9c5ed9ebf5dfac7de2c72f3fed2602354cf709beaf09c47f2a34c24bb96"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/MainActivity.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/MainActivity.kt",
+    "sha256": "7ebae999a5500fcf1f4355be738b4702743796be50dffb201d0c493d9a0b876b"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/MaterialChoice.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/MaterialChoice.kt",
+    "sha256": "0053fdf38628e9a5335b42afd7fa633275689d968d2b4767798eb66b428367e3"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/MaterialSettings.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/MaterialSettings.kt",
+    "sha256": "ce7e99e4b96893e2e25fc2ea9ee41a406169d90ff5558e27fe55279f32339306"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/ModernControls.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/ModernControls.kt",
+    "sha256": "9238475ab40f40c77b6b66e2b7afda33f8f96a015903a6914ed5edf5b657a15d"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/NineDecoder.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/NineDecoder.kt",
+    "sha256": "ce85de8c2234469161d04d328b94f53269c8e16aa746813d0633917ddce701e0"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/NinePad.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/NinePad.kt",
+    "sha256": "66912b813664c9d52b61cabae8bf5dc486d4c06fe8c5e16650336a49d2702d3f"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/PinyinEngine.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/PinyinEngine.kt",
+    "sha256": "427d144568bc6e7a9d056872b2d86b2ee6f19fa38f8c5a84335abf9443f34020"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/Prediction.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/Prediction.kt",
+    "sha256": "c6a14f132c0823765fe4e34686bd72f9d23027ec3ed755d198e4ec2c6af88def"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/Reference.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/Reference.kt",
+    "sha256": "000449ece2e6061e6077ed1d230a9c4767d7ee44c27eccb531e91023f6f76b4f"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/SettingsArt.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/SettingsArt.kt",
+    "sha256": "a306e96fd0e8d6b2749f343189e5558783462ad135cde74e8c62fd38f2606f3a"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/Strokes.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/Strokes.kt",
+    "sha256": "26b2cadb658277cdd722661a32330b0fa9fb8ebabc2edd836acf039783fac9d2"
+  },
+  "app/src/main/java/by/sss/shouhunxiaogui/Typing.kt": {
+    "path": "app/src/main/java/by/sss/shouhunxiaogui/Typing.kt",
+    "sha256": "07b83013ed5610e59652c7ff7e77310ed25571ba2c06486a37c5316503fa9a73"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/core/GlasmioDisplayCutoutFix.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/core/GlasmioDisplayCutoutFix.kt",
+    "sha256": "3ad893aa3cf74b629015d540d801e61c60f0a9d4cb3d71d1cfda7ed76cc9bd9d"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/core/GlasmioSafeArea.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/core/GlasmioSafeArea.kt",
+    "sha256": "c191636fafbb657274fe660b4878626d492f9586ac48c03f8aef3d03cb9d92f7"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/core/GlasmioTheme.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/core/GlasmioTheme.kt",
+    "sha256": "e666402e2103b5b52d6dc657393ca97facb0ff4127a88fc29f8a635cff74ded9"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/core/GlasmioTypography.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/core/GlasmioTypography.kt",
+    "sha256": "6c5d462a4656af78b039c648a2d9845371f61a9f3095d4c641950afff8aa3dc9"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/core/GlassTokens.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/core/GlassTokens.kt",
+    "sha256": "35c26e9da6e18ff1e8d466b694751a68667cf01ef04148542d4ae2f11eacfaa3"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/core/SwipeBackExclusion.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/core/SwipeBackExclusion.kt",
+    "sha256": "974262cf58ad7b3db6ff6e671a45117c92b207dbe2c3fef4af2c0f254eb02c39"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/AnimatedBlurEffect.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/AnimatedBlurEffect.kt",
+    "sha256": "40ed38e0f32b50cabffad192401d2a35f4da611164208ddd8ab66128cce6bb74"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/BottomNavigationContact.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/BottomNavigationContact.kt",
+    "sha256": "9432f64f4ccc1eede67fe8d8d85c67af115725d18c6b47c48f6aa7032f3b7732"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/DampedDragAnimation.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/DampedDragAnimation.kt",
+    "sha256": "95ac089973759ebe14ee4d52b9edc7f2e98a6b1f7981b491c4313d734ad3778d"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/DetachedBackdropCapture.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/DetachedBackdropCapture.kt",
+    "sha256": "e249d62eb8d7a2a4a9df6563ee8914e2ed43f3bea00f35fb715b4f040b6f51c7"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/DetachedSharedBackdrop.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/DetachedSharedBackdrop.kt",
+    "sha256": "6859d8d6a000a7795c7a67767f665bb6e9062a9be780800e589cc63ce2b03ce0"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/DragGestureInspector.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/DragGestureInspector.kt",
+    "sha256": "13c3a40817ac4683a9fb0acb7271092fc37ff017fbfd607a7f245d26995b9e0e"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/GlasmioTopBarEffect.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/GlasmioTopBarEffect.kt",
+    "sha256": "11642fca9488a2f4e4cd94d6e471ecbf1576e838fa711611b8973cdcbec3a41f"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassBackdrop.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassBackdrop.kt",
+    "sha256": "177eeaea9bcee74232ddf5164aaa8eb77dc90153cb2e7865a1ef6ce32029c9aa"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassConvexity.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassConvexity.kt",
+    "sha256": "120f7da458dc016922d93bb916c8d7bf7e5b4a37d082df3ed52d0e2fbc7d4aed"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassDiffusion.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassDiffusion.kt",
+    "sha256": "83fe0b5e842844c7c8b623fb6cba3a29cc967251c6b2be925e912758cedb64df"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassMaterialSource.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassMaterialSource.kt",
+    "sha256": "7bd13f6365820f6013bedf6c79e149e0ed538c6f4fbfe6aa1f9f81ca6ad25f55"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassMorphRenderer.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassMorphRenderer.kt",
+    "sha256": "edd939478b1272ca6f313683eb1ef28983b005fa4425511761b2859b5c6c7d0f"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassShapeClip.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassShapeClip.kt",
+    "sha256": "fcf7a6d13f037ccb08901531591e9a3320099742cb1ebfc6eb72f681d350a2c3"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassSurface.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/GlassSurface.kt",
+    "sha256": "7517b6df51b00a47988e1bf2a8e0b62512a17f17536854d7d3873bc2d8ad41fb"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/HorizontalControlGesture.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/HorizontalControlGesture.kt",
+    "sha256": "af132695eab363f0f532f01681fc917a3112a7a1898855cdbf8b1fd80af111a7"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/InteractiveHighlight.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/InteractiveHighlight.kt",
+    "sha256": "4783e8ae011685017f0ed0011814571b5ebd29a11dfad283523132b2be1b8c84"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/IosToolbarActionGroup.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/IosToolbarActionGroup.kt",
+    "sha256": "ee26216d30af5553bfdcf4a04311e2d91cde32d33218f9baa663bcf8c5f3eedf"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/LiquidMenuContour.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/LiquidMenuContour.kt",
+    "sha256": "1c2189dd4659d28062879a30981cbfa0b377b756645a06f80211a912099692fe"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/LiquidMenuMorphMotion.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/LiquidMenuMorphMotion.kt",
+    "sha256": "975662a68eeb62e4f7320b92266f3d323a9c356eda9b98e82d21e1f1f582f16c"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/LiquidMenuMorphSurface.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/LiquidMenuMorphSurface.kt",
+    "sha256": "0e2d19ad347b85835d147e181277d6fcf2d6c3ab6a4b4337577ec6e404d6d77e"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/LiquidMenuNativeField.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/LiquidMenuNativeField.kt",
+    "sha256": "f122550df14ef3788ec82603ddb8d626576f8be107fa0bd83125009b3955e3cf"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/MenuAnchorGesture.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/MenuAnchorGesture.kt",
+    "sha256": "53e801c5dfa77d0b10990eb62960f90e6db9c2a703ae06febe7b063140260f60"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NativeControlGlass.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NativeControlGlass.kt",
+    "sha256": "d0bb90c62be20986f51042e975d805658963b8c2d3c547993f1ce5552bb04319"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NativeControlLens.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NativeControlLens.kt",
+    "sha256": "b6766a2f2a08195df5ed488c61b3815f59686de771f19c7133bc693db4f2d052"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NativeControlLensConsumerPool.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NativeControlLensConsumerPool.kt",
+    "sha256": "06d5e5d17596672d596e0a95825927091cf02334cf4e8bcdd04ef29738ddeaf6"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NativeControlLensOptics.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NativeControlLensOptics.kt",
+    "sha256": "f374a81bccf73fafe5d3914168eefa29fa4b9368d68ea260243cd567a26ab92e"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NativeGlassCompletion.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NativeGlassCompletion.kt",
+    "sha256": "ce9ea44319eeeae74fe53b012a40599b59d0aac932c9582db741afc5668a092e"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NativeGlassMipPyramid.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NativeGlassMipPyramid.kt",
+    "sha256": "046c6631d0d73f51c80847ef6399f9a3490caaff2435cf69f40294588d13b79b"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationContactField.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationContactField.kt",
+    "sha256": "2439099214786fbf345e493274bc97236b1e357587dd64dcb3ebe73c6ee46f42"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationContactRefraction.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationContactRefraction.kt",
+    "sha256": "a58cb72bd1714e7986d3dd15a1f337d8e7bee82e7cff8e7e9ccf01885f18d20e"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationDropShadow.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationDropShadow.kt",
+    "sha256": "8ca24f0a02ce76a30c1fb86e865b0bf00cd4f32ba31ac2c61dbb2f909d4f9b8e"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassFilter.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassFilter.kt",
+    "sha256": "a724cf95031b7853a44043bcf6297daf853ca8d9937693d00382df28d7edd2f9"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassGeometry.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassGeometry.kt",
+    "sha256": "edff9e73f58b66bcc4d8ff0544ea0e8c1433be2cfd4e1548ef1805b768830c0e"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassMaterial.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassMaterial.kt",
+    "sha256": "22c97a2b9f1f0c70001e0229efdc7d1e490594350538c70d2d7663decb2cd2bc"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassOutlineShape.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassOutlineShape.kt",
+    "sha256": "7cac0778597b0d83e25aa8067bd185ac4a6b192c75b96440190c6dfc9f760d9c"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassUnionShape.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationGlassUnionShape.kt",
+    "sha256": "baf84fac6ab0c16e924ff49630b8cd39e16650d19aba9912a326544d6edcd6f4"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationIndicatorGeometry.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationIndicatorGeometry.kt",
+    "sha256": "b765c958de8f8d25dd9ad9f2516aff1f9018a362a4bb977af9d5ae3868ea782a"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationInnerShadows.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationInnerShadows.kt",
+    "sha256": "5f6d2163edcff62a6f948cfc34218c5dabcc9836430dfc45968da8f2c89e04da"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationMaterialRenderer.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationMaterialRenderer.kt",
+    "sha256": "238c4de6d261b61da5b7fe0af49d95bf4fc3b7a6296644b36f24527fc6c51c91"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationNativeUnion.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationNativeUnion.kt",
+    "sha256": "50342344dcb6d37b81abd1efac64168b6ee48719de8cb376ec7e5c09b488a88c"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationShadowLift.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/NavigationShadowLift.kt",
+    "sha256": "ad8d3aca1aa15d55b05ec38a0c31ab26bb8d68bdea5ad0c1f8c7b86368b2c03a"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/PressHighlightRenderer.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/PressHighlightRenderer.kt",
+    "sha256": "e8f37f80d2aa7fbebd2f159cc79d03f3711da222ea8f1aa2a4cc20113598b32a"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/ProgressiveBackdropBlur.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/ProgressiveBackdropBlur.kt",
+    "sha256": "2111b9c657b1d859b59d616adaf0117406e151d0e52abb9a3412e7fb3a3d1b41"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/SettledBackdrop.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/SettledBackdrop.kt",
+    "sha256": "17635a21bbbedff07afc96d1b3e1c20e75d9ced7e6ea2d9e9ccd6c0c7d704477"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/SheetBackdropRenderer.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/SheetBackdropRenderer.kt",
+    "sha256": "64fe586f4f2b1cce5a923713dd9322d95dd84265e33146210e659921ee7eb7c6"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/SidebarGlassFilter.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/SidebarGlassFilter.kt",
+    "sha256": "8914c834ccd0b82d7f0e0de8e03215ce4b18fa9efc75da65c2ac9a8023edcf32"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/StationaryMipTransform.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/StationaryMipTransform.kt",
+    "sha256": "492dad43fa907d392d4f3a94cc48663bb570bb7ea4a0062d77f58fecfa190c7d"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/AdaptiveGlass.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/AdaptiveGlass.kt",
+    "sha256": "234b1014d5f33eede88137ec9521a18c0c177b405c053c3af6e5d047890ed4e8"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/Backdrop.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/Backdrop.kt",
+    "sha256": "b604cb01afb1af49b76883b1fe0f9281bc1e7b76f066fd8707bd8b99c8333e3a"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/BackdropEffectScope.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/BackdropEffectScope.kt",
+    "sha256": "56f001a751804ad395c33b8ab9399dd3e99f75ca2407185d3489ad169304ebbb"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/BackdropLuminance.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/BackdropLuminance.kt",
+    "sha256": "7114b6e2dd3cdbfb07399fbfad388810785112a07918eb85936b0c64312b8e0f"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/DrawBackdropModifier.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/DrawBackdropModifier.kt",
+    "sha256": "d26286797a6907f80f0e7d5ae97fcec13df07ccf0ef30aadbcc230462f2b3cc7"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/GlassColorSpace.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/GlassColorSpace.kt",
+    "sha256": "40f2c6ab4d62baff8d2aa24e526d80d2ab3ac210089cbcb690f69e1a980f3a15"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/GlassDynamicRange.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/GlassDynamicRange.kt",
+    "sha256": "4e2c02a7646776f75d3473d6d91ed492eca37a10c92790c9d9529a702d349c3c"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/LICENSE-AndroidLiquidGlass.txt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/LICENSE-AndroidLiquidGlass.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/NOTICE.md": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/NOTICE.md",
+    "sha256": "b9238798a2623903ca5683c2060bdc085f9e6e3c0550a6bd71bd57452e6c0455"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/Platform.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/Platform.kt",
+    "sha256": "c0dbc9765c1711932c0484af2bf0f073ab30a953970fa145cb9db55a7ab423ef"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/RuntimeShader.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/RuntimeShader.kt",
+    "sha256": "6086a0fbdcd001656ba45fd3bd67d4e263a1eaa203808a62952379b6ab8cb3f5"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/RuntimeShaderCache.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/RuntimeShaderCache.kt",
+    "sha256": "c412ecf57d6cfa4c5c472f4b459965fa559f6450643a5b18122b9d90b3e8c112"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/SamplingPolicy.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/SamplingPolicy.kt",
+    "sha256": "829408634a1b295e19dfa63b4a5870ad57563283aa80bb1180acb72da0f2cd3f"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/Backdrop.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/Backdrop.kt",
+    "sha256": "504eb593697b950da11a78911783c445d2472b1df2e07a31081ce3568be84ec5"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/CanvasBackdrop.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/CanvasBackdrop.kt",
+    "sha256": "ced97692aed813603a88e516e6b4471404cc142be7a0af2910ca6d44ef9be1b2"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/CombinedBackdrop.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/CombinedBackdrop.kt",
+    "sha256": "dc1bbea20d987e22fd0fd8467004ed853d548c70196d903ab05312171a34fd1d"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/EmptyBackdrop.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/EmptyBackdrop.kt",
+    "sha256": "ec6b03ba9d17e780d38e24946e89a3de78fcdc1f024a084cd9920562c1a111c0"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/LayerBackdrop.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/LayerBackdrop.kt",
+    "sha256": "d8bbba11dfa87a2b629ea28b688c6beca3286d2102022b5b3b736d63b1752fd0"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/LayerBackdropModifier.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/LayerBackdropModifier.kt",
+    "sha256": "e613367674766e6cc9e0e04f51bb1eb11b14b6441aef31d2ed9e80119af36ecb"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/SidebarBackgroundExtensionBackdrop.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/backdrops/SidebarBackgroundExtensionBackdrop.kt",
+    "sha256": "7a1bd5f55e557c101c0a2c4f646081aaef8e9d4c62f575d57bfc30c425ac042d"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/Blur.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/Blur.kt",
+    "sha256": "8f6864f2f9c0408f8fe016d7ce5e280b2dd50e03ea1aea6deb886782637aae08"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/ColorFilter.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/ColorFilter.kt",
+    "sha256": "60e11f62d3c419ffd55b8c1f66214f7f4921937d1e9b7bc40f4a8329a1ad6449"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/Lens.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/Lens.kt",
+    "sha256": "be4f8c2d3647343805c01ba30ec05bded6ca4d304f31ef163a1618c2bd15243e"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/RenderEffect.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/RenderEffect.kt",
+    "sha256": "293d6f956eb47cc4d49ae2dca50b6c55c3c6fe0d99fdb88d9f2fb21c53fb5b9a"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/Vibrancy.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/effects/Vibrancy.kt",
+    "sha256": "8ed94beb48864c186e7a22636d7aa136ae398e0e748b651299452704bfe7a393"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/Highlight.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/Highlight.kt",
+    "sha256": "8fa29da09c9fe2a10a150c938f9bd5ea94cb0f5b35b5a1e5549ce25b38fd15f1"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/HighlightModifier.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/HighlightModifier.kt",
+    "sha256": "d36f76a202ee662c7e50b4c7750da07d2043113895f5f72ef22cd27174d1b5b3"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/HighlightStyle.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/HighlightStyle.kt",
+    "sha256": "057441e0ad618e85eb17b42f3660fbf7372f99cdebe4e9b2e57866babd790a18"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/NativeGlassEdges.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/NativeGlassEdges.kt",
+    "sha256": "466cae8b7bcf5e6f4b9763ad73f8a7f78e20c36daaa89b491d3ca5e4c580961e"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/NativeVibrantColorMatrix.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/highlight/NativeVibrantColorMatrix.kt",
+    "sha256": "b331c26c6cc0444ae539b347da23b9b90b989a0d18bfdbe5367d8471d4967337"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/InverseLayerScope.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/InverseLayerScope.kt",
+    "sha256": "c65bed2d23c1786f12c873bef191dc45aca52fbca5aaae4ae71b2e5c20faea1e"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/LayerRecorder.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/LayerRecorder.kt",
+    "sha256": "40a93fe47e0c8d601efa5921ef534b7b61b4d965914348150e3018c61699839e"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/Outline.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/Outline.kt",
+    "sha256": "2a89ad0e4e68b5a87183bc7ddfd1a40e1c6253ecca8735998982a24d235200d5"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/RenderEffect.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/RenderEffect.kt",
+    "sha256": "1020825c595cf1c71d7c0fe308044da668c1486c44d41029c758f9e754aa3aeb"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/ShapeProvider.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/internal/ShapeProvider.kt",
+    "sha256": "398d31411c0f0063ae634670898a272065f962178ebcf1e49af9bd742294b5fb"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/optics/GlassSdf.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/optics/GlassSdf.kt",
+    "sha256": "869cbe501fc66b13077bbc9714ec8dcb5bbba75d2ec38db3a4f4f8e957001130"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/optics/NativeGlassRefraction.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/optics/NativeGlassRefraction.kt",
+    "sha256": "d2cc53ed6d2939934b6c7854c7d232c99be157a7acce8b6e479d0a49cd936dbc"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/shadow/InnerShadow.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/shadow/InnerShadow.kt",
+    "sha256": "763a061e759fc954703c6bde00be3f0d714a578e86b3c10c76ce80e50f93ea9f"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/shadow/InnerShadowModifier.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/shadow/InnerShadowModifier.kt",
+    "sha256": "d9ce3831642c4bc594f89a51f0922c0878071ec5b3e9ccf24c810046562f3f7d"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/shadow/Shadow.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/shadow/Shadow.kt",
+    "sha256": "e0823babdc8a16c1a0f906121b29e0cd5bc43a7527dcc3711cadeb5dee8bb84f"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/glass/render/shadow/ShadowModifier.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/glass/render/shadow/ShadowModifier.kt",
+    "sha256": "8df769e3e28da7cabe94acd6e6a0d876190fbbf8d686da8353c1039e34cd6d69"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/icons/SfSymbol.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/icons/SfSymbol.kt",
+    "sha256": "6932b82f3778fdbb18b275d1f51e3f54b5c6a4d202049ca8b43c8a2dcd58abe5"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/ui/ControlLensBackground.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/ui/ControlLensBackground.kt",
+    "sha256": "2092494d3fa1f2d9bd9b51f3834496fcded986a82b1238f00964f24de9b00d7e"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/ui/ControlLensOverlay.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/ui/ControlLensOverlay.kt",
+    "sha256": "07cc38fa70f69c6e1bca506cf37f83342f7951c4ad2974f393be06c5a1784857"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/ui/GlasmioSlider.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/ui/GlasmioSlider.kt",
+    "sha256": "4114377519ec4346c6d7f7a948f46a4a1a7e4301d1cf9617b779f9378b1eddb4"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/ui/GlasmioSliderTrackConfiguration.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/ui/GlasmioSliderTrackConfiguration.kt",
+    "sha256": "980431a65975f8e00b004f4478193613d47c681215cd18d017865edf43d283a9"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/ui/GlassControls.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/ui/GlassControls.kt",
+    "sha256": "b7b775d1d6e4ceb7d1fa562aedb652173097d4507d6aa87a696e001d7732320f"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/ui/IosLoupeMotion.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/ui/IosLoupeMotion.kt",
+    "sha256": "ba848b48ac4a317983e448d3e4dc8db556cd8ee00868315a912eed390c5287b9"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/ui/IosMenus.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/ui/IosMenus.kt",
+    "sha256": "e0ce4b1ac80956d826fbf133a054bcd7be470918317e6fa4544f14e1e8a0386b"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/ui/IosSheetMotion.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/ui/IosSheetMotion.kt",
+    "sha256": "0c600c898906f8eb03ddca5d7bfe7958b85f236511f5eef40ee66aca970ed5dd"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/ui/MenuDragTargets.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/ui/MenuDragTargets.kt",
+    "sha256": "004b6f7f6e990b52561fe1d4169bb983569eabe592cdd938bb273f5cdcd38baf"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/ui/MenuPanelMotion.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/ui/MenuPanelMotion.kt",
+    "sha256": "0436bb1ad3c6f4b19fd30c3fffc11a585d755d2585c88386c190def48da515a7"
+  },
+  "app/src/main/java/io/github/neoruaa/glasmio/ui/NavigationTabMotion.kt": {
+    "path": "app/src/main/java/io/github/neoruaa/glasmio/ui/NavigationTabMotion.kt",
+    "sha256": "8eb3c0c51e8f105ffbdd932663922ebc2283b9d9380d08ccfdf49d8c6cc7a831"
+  },
+  "app/src/main/jniLibs/arm64-v8a/libglasmio_liquid_menu_sdf.so": {
+    "path": "app/src/main/jniLibs/arm64-v8a/libglasmio_liquid_menu_sdf.so",
+    "sha256": "a66efae876129a7c3cab47488090044dea0a14e925caece12b98a6bdbc7b3d91"
+  },
+  "app/src/main/jniLibs/armeabi-v7a/libglasmio_liquid_menu_sdf.so": {
+    "path": "app/src/main/jniLibs/armeabi-v7a/libglasmio_liquid_menu_sdf.so",
+    "sha256": "4808f4fd12c6c1fb0252e6461b32b4048ccf0158dd1441aecf8c9178d50256fb"
+  },
+  "app/src/main/jniLibs/x86/libglasmio_liquid_menu_sdf.so": {
+    "path": "app/src/main/jniLibs/x86/libglasmio_liquid_menu_sdf.so",
+    "sha256": "8b2c2fc44b7a199b5f925d536e8a141d98f4847776e366eb9e6dee5c23964170"
+  },
+  "app/src/main/jniLibs/x86_64/libglasmio_liquid_menu_sdf.so": {
+    "path": "app/src/main/jniLibs/x86_64/libglasmio_liquid_menu_sdf.so",
+    "sha256": "2d52e8fb0057b8f48551eca1c9d14879be7f17c7b735f6d5d9372e0f0f4aeb31"
+  },
+  "app/src/main/res/drawable/ic_launcher_background.xml": {
+    "path": "app/src/main/res/drawable/ic_launcher_background.xml",
+    "sha256": "fc58203e0e36d0637d9eac32c2a8e09007338abd25be892184f0a5d4f09741a0"
+  },
+  "app/src/main/res/drawable/ic_launcher_foreground.xml": {
+    "path": "app/src/main/res/drawable/ic_launcher_foreground.xml",
+    "sha256": "ea6abb718cef44bb97183c276682807d9a18576c79b4996e8f35503bd2a40b71"
+  },
+  "app/src/main/res/drawable-nodpi/launcher_image.webp": {
+    "path": "app/src/main/res/drawable-nodpi/launcher_image.webp",
+    "sha256": "016f21b49959f2bfb717c73929725fbc32be679e651e0e9700a421d7be8ef8dc"
+  },
+  "app/src/main/res/drawable-nodpi/launcher_mono.png": {
+    "path": "app/src/main/res/drawable-nodpi/launcher_mono.png",
+    "sha256": "2e8871c893197a23ae0e3653775507bd51754b68399be855f0c90fafd661d9bf"
+  },
+  "app/src/main/res/drawable-nodpi/liquid_caps.png": {
+    "path": "app/src/main/res/drawable-nodpi/liquid_caps.png",
+    "sha256": "1dc18ca9cf4d2260fb41c2e018b262b3e90960f1bb78610dc15917a3034fd76c"
+  },
+  "app/src/main/res/drawable-nodpi/ref_delete.png": {
+    "path": "app/src/main/res/drawable-nodpi/ref_delete.png",
+    "sha256": "9b4461cd60c1efa3e6c3aca167930879ae2d5886945fb647a7415753a182c1f2"
+  },
+  "app/src/main/res/drawable-nodpi/ref_down.png": {
+    "path": "app/src/main/res/drawable-nodpi/ref_down.png",
+    "sha256": "a453b1e8d16cfe6461f8c80f967894c6f526b8278ffe33e917556a2fb369c9c2"
+  },
+  "app/src/main/res/drawable-nodpi/ref_emoji.png": {
+    "path": "app/src/main/res/drawable-nodpi/ref_emoji.png",
+    "sha256": "b0634136cc0658d3a293f3f00586dfdd444b256d371ca2c32ea98eca8b0088d8"
+  },
+  "app/src/main/res/drawable-nodpi/ref_globe.png": {
+    "path": "app/src/main/res/drawable-nodpi/ref_globe.png",
+    "sha256": "9690363cac84d4908f1883fd2cc03ecb95baad8d975b678dd7bc34306dbf4a4d"
+  },
+  "app/src/main/res/drawable-nodpi/ref_keycaps.png": {
+    "path": "app/src/main/res/drawable-nodpi/ref_keycaps.png",
+    "sha256": "a0d1aba146788f9671378f234dd5ba4ec113edabf5df1a552475ce22e7e90ae8"
+  },
+  "app/src/main/res/drawable-nodpi/ref_mic.png": {
+    "path": "app/src/main/res/drawable-nodpi/ref_mic.png",
+    "sha256": "40f63933c390d6191afbf014b258ecd2fc2fce45336330be260c759816cac027"
+  },
+  "app/src/main/res/drawable-nodpi/ref_shift.png": {
+    "path": "app/src/main/res/drawable-nodpi/ref_shift.png",
+    "sha256": "310ccc9b3859604689ef617b7615411dcbd235c1616fd8bf4a1468d408ed8562"
+  },
+  "app/src/main/res/drawable-nodpi/settings_wallpaper.webp": {
+    "path": "app/src/main/res/drawable-nodpi/settings_wallpaper.webp",
+    "sha256": "8efcdac4550e9723cef122ee8bd4499c45242e423f6cfa291086710bf9f59177"
+  },
+  "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml": {
+    "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+    "sha256": "83f998ec00daa0da45430160d92e27705845bf1fa1f3f512d36e6e1fa91c9a56"
+  },
+  "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml": {
+    "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+    "sha256": "83f998ec00daa0da45430160d92e27705845bf1fa1f3f512d36e6e1fa91c9a56"
+  },
+  "app/src/main/res/mipmap-hdpi/ic_launcher.webp": {
+    "path": "app/src/main/res/mipmap-hdpi/ic_launcher.webp",
+    "sha256": "8894f77f7a4b32b017921ed26060ed02aa7322faab41b9cd591dcabcdf907138"
+  },
+  "app/src/main/res/mipmap-hdpi/ic_launcher_round.webp": {
+    "path": "app/src/main/res/mipmap-hdpi/ic_launcher_round.webp",
+    "sha256": "a999a17344f4570e82f9de8855ad3ea387964e37128597d8daf22f3a9c49035d"
+  },
+  "app/src/main/res/mipmap-mdpi/ic_launcher.webp": {
+    "path": "app/src/main/res/mipmap-mdpi/ic_launcher.webp",
+    "sha256": "8b6da972abb43eb084b74cd098af0aa957357c2ef81ef67e286f45004c3a70fb"
+  },
+  "app/src/main/res/mipmap-mdpi/ic_launcher_round.webp": {
+    "path": "app/src/main/res/mipmap-mdpi/ic_launcher_round.webp",
+    "sha256": "6bb52ff361b99da61b15d32a4e5550d7451c3a889cb489d9e84072375cb1b645"
+  },
+  "app/src/main/res/mipmap-xhdpi/ic_launcher.webp": {
+    "path": "app/src/main/res/mipmap-xhdpi/ic_launcher.webp",
+    "sha256": "10c31554c087b3e665a44a4cf09f310e9fdeb08ba1d84894ab4049856cbfd71e"
+  },
+  "app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp": {
+    "path": "app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp",
+    "sha256": "570dd3f2d1095c26c8976ff0ce469b9b1afae872f959b2c3330f6125a0d3c0aa"
+  },
+  "app/src/main/res/mipmap-xxhdpi/ic_launcher.webp": {
+    "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
+    "sha256": "7e4962a4e042d9598defabdd44e7194fb35903a72f4f07a423d0ee8e738ab84f"
+  },
+  "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp": {
+    "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp",
+    "sha256": "e13160f4319e448ba3f776abbda3068c732b21b99c3cf2d23f8e387ea076456f"
+  },
+  "app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp": {
+    "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+    "sha256": "781320e377166d48f6c421d9ad2b6fc9a982845fb9b78a1aa993dec67e9c9b6e"
+  },
+  "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp": {
+    "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+    "sha256": "b8a61f72575032894e0cb9b714e2df6c735011505dfbace6c53102d40261d255"
+  },
+  "app/src/main/res/raw/action.wav": {
+    "path": "app/src/main/res/raw/action.wav",
+    "sha256": "1d2f7eba6035c13b626562344f14b49a4b0389c2472de7a01b2b505958c38444"
+  },
+  "app/src/main/res/raw/erase.wav": {
+    "path": "app/src/main/res/raw/erase.wav",
+    "sha256": "9558c5aff1d187586d4ee3984592dc4f857f80648c9989174e0548eb361bfdcd"
+  },
+  "app/src/main/res/raw/letter.wav": {
+    "path": "app/src/main/res/raw/letter.wav",
+    "sha256": "e8fc74254f2ba497ba940def25051833df028442bff9fbc3bac00da8ac1f6c35"
+  },
+  "app/src/main/res/raw/listen_off.wav": {
+    "path": "app/src/main/res/raw/listen_off.wav",
+    "sha256": "3855d82edeaa7a8ab3418cff4f39e7776b5893f1b749007cb52e8d477bbb62a1"
+  },
+  "app/src/main/res/raw/listen_on.wav": {
+    "path": "app/src/main/res/raw/listen_on.wav",
+    "sha256": "5eb2fb2f6846d59d2a5b96303e831fd28dda862ae7d318a92f399c298ca43061"
+  },
+  "app/src/main/res/raw/mode.wav": {
+    "path": "app/src/main/res/raw/mode.wav",
+    "sha256": "1d2f7eba6035c13b626562344f14b49a4b0389c2472de7a01b2b505958c38444"
+  },
+  "app/src/main/res/values/colors.xml": {
+    "path": "app/src/main/res/values/colors.xml",
+    "sha256": "31e0230ab2d96fa128a11705e85e590f3462745dc3c04bc851bc724a445921c1"
+  },
+  "app/src/main/res/values/strings.xml": {
+    "path": "app/src/main/res/values/strings.xml",
+    "sha256": "2223fe356423153446ee350fa673b7718e0d60945f5737e985fbb46a46d32ef7"
+  },
+  "app/src/main/res/values/themes.xml": {
+    "path": "app/src/main/res/values/themes.xml",
+    "sha256": "664bcc7f3bb60c14f096a34062c796a2482b6231b30ea722b20f2edbacb38a48"
+  },
+  "app/src/main/res/xml/backup_rules.xml": {
+    "path": "app/src/main/res/xml/backup_rules.xml",
+    "sha256": "9024c577600b4f9a55e8ca4be077e1fbab634e7a7528324a61b0583b81267e47"
+  },
+  "app/src/main/res/xml/data_extraction_rules.xml": {
+    "path": "app/src/main/res/xml/data_extraction_rules.xml",
+    "sha256": "5f4a1717e38b32ef69e1841cf1b7c38ec22d3f233e221214a3f64115bd1514fd"
+  },
+  "app/src/main/res/xml/method.xml": {
+    "path": "app/src/main/res/xml/method.xml",
+    "sha256": "6f64057ecd508b8f3fc20adfcf5cfe4dc99f0de7f41896bd7d7f10d139e9f0c6"
+  },
+  "app/src/main/resources/META-INF/Glasmio-Capture-LICENSE.txt": {
+    "path": "app/src/main/resources/META-INF/Glasmio-Capture-LICENSE.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "app/src/main/resources/META-INF/Glasmio-Capture-NOTICE.txt": {
+    "path": "app/src/main/resources/META-INF/Glasmio-Capture-NOTICE.txt",
+    "sha256": "a4d6673278cb4a92a88089c779395df567a2f9f09535c249fe9d74278d9cf1ba"
+  },
+  "app/src/test/java/by/sss/shouhunxiaogui/ChoiceTest.kt": {
+    "path": "app/src/test/java/by/sss/shouhunxiaogui/ChoiceTest.kt",
+    "sha256": "52bc401438ebfd02b34e5f15ac6def5be6c1aebec7f255e541577da42aa14e96"
+  },
+  "app/src/test/java/by/sss/shouhunxiaogui/EngineTest.kt": {
+    "path": "app/src/test/java/by/sss/shouhunxiaogui/EngineTest.kt",
+    "sha256": "1350d0229f9f5670a8b8b8cea93da182a0f697b85f75aa76c531fd27ba0476f2"
+  },
+  "app/src/test/java/by/sss/shouhunxiaogui/InputExtrasTest.kt": {
+    "path": "app/src/test/java/by/sss/shouhunxiaogui/InputExtrasTest.kt",
+    "sha256": "d9cf2fe1927acb5354074cf40be0343c7b452d87640b73d24ecc5da09c645ce0"
+  },
+  "app/src/test/java/by/sss/shouhunxiaogui/KeyboardTest.kt": {
+    "path": "app/src/test/java/by/sss/shouhunxiaogui/KeyboardTest.kt",
+    "sha256": "c01a81cdbce5536f0467804eaaecde697df24d7932db13189eb81d99af6c2fa6"
+  },
+  "app/src/test/java/by/sss/shouhunxiaogui/LiquidTest.kt": {
+    "path": "app/src/test/java/by/sss/shouhunxiaogui/LiquidTest.kt",
+    "sha256": "f32f90ac8f2fb25efe3f0f183f807c3e9d9f129f5c4742a3c5ef27c39abb3a03"
+  },
+  "app/src/test/java/by/sss/shouhunxiaogui/MaterialSyncTest.kt": {
+    "path": "app/src/test/java/by/sss/shouhunxiaogui/MaterialSyncTest.kt",
+    "sha256": "2a37b2a7b485b1f5f0913067ee99f9c74f34f1e4b8911cada56d35940851afce"
+  },
+  "app/src/test/java/by/sss/shouhunxiaogui/PrismTest.kt": {
+    "path": "app/src/test/java/by/sss/shouhunxiaogui/PrismTest.kt",
+    "sha256": "950eed238eb3af4b63d772f05696956dafbdaad0492d2dd2352194dea669fdc0"
+  },
+  "app/src/test/java/by/sss/shouhunxiaogui/ReferenceTest.kt": {
+    "path": "app/src/test/java/by/sss/shouhunxiaogui/ReferenceTest.kt",
+    "sha256": "797bd22b145b2986e9be7d578f0a621e45184568147702fe145ef02a0a3a00b1"
+  },
+  "app/src/test/java/by/sss/shouhunxiaogui/SessionTest.kt": {
+    "path": "app/src/test/java/by/sss/shouhunxiaogui/SessionTest.kt",
+    "sha256": "5ccc1abeea0ad44aa29a7959be3b5249efff58c4c78178fe7101dd24ded8460b"
+  },
+  "app/src/test/java/io/github/neoruaa/glasmio/glass/AnimatedBlurEffectTest.kt": {
+    "path": "app/src/test/java/io/github/neoruaa/glasmio/glass/AnimatedBlurEffectTest.kt",
+    "sha256": "34b1364abc3531cb097e0c0be3e31d3387840717dfeee01bc2bf2da59217db32"
+  },
+  "app/src/test/java/io/github/neoruaa/glasmio/glass/DampedDragAnimationTest.kt": {
+    "path": "app/src/test/java/io/github/neoruaa/glasmio/glass/DampedDragAnimationTest.kt",
+    "sha256": "bfe95f60a931d4803496ce6b160aee24a5f76e01607e8209589f0e0c9c37fe20"
+  },
+  "app/src/test/java/io/github/neoruaa/glasmio/glass/GlassDiffusionTest.kt": {
+    "path": "app/src/test/java/io/github/neoruaa/glasmio/glass/GlassDiffusionTest.kt",
+    "sha256": "54f38384d26f282488040f46dca24c38ec57be6552e1700f2f6704d6201edcb6"
+  },
+  "app/src/test/java/io/github/neoruaa/glasmio/glass/LiquidMenuMorphMotionTest.kt": {
+    "path": "app/src/test/java/io/github/neoruaa/glasmio/glass/LiquidMenuMorphMotionTest.kt",
+    "sha256": "32489b7b27af85223f34dc5a3e60140c9018ae3edc0655815f8e4aa877587399"
+  },
+  "app/src/test/java/io/github/neoruaa/glasmio/glass/NavigationContactContourTest.kt": {
+    "path": "app/src/test/java/io/github/neoruaa/glasmio/glass/NavigationContactContourTest.kt",
+    "sha256": "f3dcbe1fd73d918504713122f1b701c280474e3b43a05a6c436a5d7354ccd24f"
+  },
+  "app/src/test/java/io/github/neoruaa/glasmio/glass/NavigationGlassHdrContractTest.kt": {
+    "path": "app/src/test/java/io/github/neoruaa/glasmio/glass/NavigationGlassHdrContractTest.kt",
+    "sha256": "9d365eeced9bb1bb4d364f6f7cb063eb58962ad43300e7d26b84cf3d899cf33a"
+  },
+  "app/src/test/java/io/github/neoruaa/glasmio/glass/NavigationIndicatorLensTest.kt": {
+    "path": "app/src/test/java/io/github/neoruaa/glasmio/glass/NavigationIndicatorLensTest.kt",
+    "sha256": "ce09bcb843262289f3b937930d514458b1924b3c60641e2e01ca9ae4d88856e4"
+  },
+  "app/src/test/java/io/github/neoruaa/glasmio/glass/render/RuntimeShaderPoolTest.kt": {
+    "path": "app/src/test/java/io/github/neoruaa/glasmio/glass/render/RuntimeShaderPoolTest.kt",
+    "sha256": "ae41dc4eaa1dda12149f0fca6cb4423284069e0d243c39cc0214caeb9fb50026"
+  },
+  "app/src/test/java/io/github/neoruaa/glasmio/ui/MenuPanelMotionTest.kt": {
+    "path": "app/src/test/java/io/github/neoruaa/glasmio/ui/MenuPanelMotionTest.kt",
+    "sha256": "220c77b1439c3b4837658b7130d48f55d6d681650cf2f56aa5a1a6326546f6eb"
+  },
+  "app/src/test/java/io/github/neoruaa/glasmio/ui/NavigationTabMotionTest.kt": {
+    "path": "app/src/test/java/io/github/neoruaa/glasmio/ui/NavigationTabMotionTest.kt",
+    "sha256": "f8c8b54f0c2f81da407c6ea3d9f0286c77c71eb3054ec4f0bf575254149ed411"
+  },
+  "app/src/test/java/io/github/neoruaa/glasmio/ui/SliderScaleTest.kt": {
+    "path": "app/src/test/java/io/github/neoruaa/glasmio/ui/SliderScaleTest.kt",
+    "sha256": "0687f65de480797d44d6ff5b33f7f717f451934c4b18d1f83cda07bb0c58e16e"
+  },
+  "app/libs/capsule-2.1.3.jar": {
+    "path": "app/libs/capsule-2.1.3.jar",
+    "sha256": "0f1ad955114f0db15166fe22d184eac6c5a8a69fddbd099f56ee26cc4104fcb8"
+  },
+  "app/libs/jna.aar": {
+    "path": "app/libs/jna.aar",
+    "sha256": "7f053e3ec99e14dd71259c82c1c8a02738d64a13c31226b2acc170f3060951e0"
+  },
+  "app/libs/remix.jar": {
+    "path": "app/libs/remix.jar",
+    "sha256": "eda29335e1c92fbe72737e08ffc7d8fd2908aac49f58d5903fe0147f54bf99fe"
+  },
+  "app/libs/shapes-android-1.2.1.jar": {
+    "path": "app/libs/shapes-android-1.2.1.jar",
+    "sha256": "af89ff7901b36b8fddb1f891fd94384176130ed78295b2f1c7b4d9f08b30c18c"
+  },
+  "app/libs/vosk.aar": {
+    "path": "app/libs/vosk.aar",
+    "sha256": "ab2f8b91ac8051561aa325546b35fed9a68b36b8121bac5c6fb927525c4adfad"
+  },
+  "app/build.gradle.kts": {
+    "path": "docs/baseline/app/build.gradle.kts",
+    "sha256": "b2b42756b8bb229c06fbfc9b117a5ef5987ca60596ad69d146237984f79b7892"
+  },
+  "app/proguard-rules.pro": {
+    "path": "app/proguard-rules.pro",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "verification/TEST-by.sss.shouhunxiaogui.ChoiceTest.xml": {
+    "path": "verification/TEST-by.sss.shouhunxiaogui.ChoiceTest.xml",
+    "sha256": "d7376ffa90582ff587f2c2e01b39a6a9a24faceb1e042652ccfcf7492618b822"
+  },
+  "verification/TEST-by.sss.shouhunxiaogui.EngineTest.xml": {
+    "path": "verification/TEST-by.sss.shouhunxiaogui.EngineTest.xml",
+    "sha256": "3f06212f9778d0b63381b687fab11c9401e7b7daa192ccf1fcecf381051adf13"
+  },
+  "verification/TEST-by.sss.shouhunxiaogui.InputExtrasTest.xml": {
+    "path": "verification/TEST-by.sss.shouhunxiaogui.InputExtrasTest.xml",
+    "sha256": "49451de72079444b4d99920b4f7f949d07581bb9d28ec14a0173c6a8c0acb8b6"
+  },
+  "verification/TEST-by.sss.shouhunxiaogui.KeyboardTest.xml": {
+    "path": "verification/TEST-by.sss.shouhunxiaogui.KeyboardTest.xml",
+    "sha256": "989414484ff32ac58912295fa5439ddbaa71f3fbc7d4760d7f625b512aa34ee7"
+  },
+  "verification/TEST-by.sss.shouhunxiaogui.LiquidTest.xml": {
+    "path": "verification/TEST-by.sss.shouhunxiaogui.LiquidTest.xml",
+    "sha256": "fc70d8af60bcba082bd9f162ad4e236554096f1b685a24b7f0ff6f4cfe669447"
+  },
+  "verification/TEST-by.sss.shouhunxiaogui.MaterialSyncTest.xml": {
+    "path": "verification/TEST-by.sss.shouhunxiaogui.MaterialSyncTest.xml",
+    "sha256": "3809f08887676bbd76da101bc5a4fe1d84aa5f1b21b912042b4f20117e42ff91"
+  },
+  "verification/TEST-by.sss.shouhunxiaogui.PrismTest.xml": {
+    "path": "verification/TEST-by.sss.shouhunxiaogui.PrismTest.xml",
+    "sha256": "ca4a36aa9fac28e8b4f33630775a53ad2b20decddda6bcbb8de770e5d74db66b"
+  },
+  "verification/TEST-by.sss.shouhunxiaogui.ReferenceTest.xml": {
+    "path": "verification/TEST-by.sss.shouhunxiaogui.ReferenceTest.xml",
+    "sha256": "d9700c0d8d5371992663c5ee6a42e910b091fd3f6348d269746fabd3298e413d"
+  },
+  "verification/TEST-by.sss.shouhunxiaogui.SessionTest.xml": {
+    "path": "verification/TEST-by.sss.shouhunxiaogui.SessionTest.xml",
+    "sha256": "cc4b571dc7d8dcca7e438fd0109391818a0e62649c6068c99b031b5d80c5bcdb"
+  },
+  "verification/TEST-io.github.neoruaa.glasmio.glass.AnimatedBlurEffectTest.xml": {
+    "path": "verification/TEST-io.github.neoruaa.glasmio.glass.AnimatedBlurEffectTest.xml",
+    "sha256": "27a0751fdcdef9228a597a17e44554e5560433d446b9d27d7c6dda5b6d3a6a19"
+  },
+  "verification/TEST-io.github.neoruaa.glasmio.glass.DampedDragAnimationTest.xml": {
+    "path": "verification/TEST-io.github.neoruaa.glasmio.glass.DampedDragAnimationTest.xml",
+    "sha256": "22da3815a72359b76e7372f0a52346fb9bf6f539bb91e91e0436ba94094d8f86"
+  },
+  "verification/TEST-io.github.neoruaa.glasmio.glass.GlassDiffusionTest.xml": {
+    "path": "verification/TEST-io.github.neoruaa.glasmio.glass.GlassDiffusionTest.xml",
+    "sha256": "0b8a1006bb3ee6429e127a13c8c2423af7ee4ea97a6a988dd5b2bb132d8279c1"
+  },
+  "verification/TEST-io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest.xml": {
+    "path": "verification/TEST-io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest.xml",
+    "sha256": "994cee2c14157cd315ba6489dfbabce330e5a84c5952388adf8d963845b0e6af"
+  },
+  "verification/TEST-io.github.neoruaa.glasmio.glass.NavigationContactContourTest.xml": {
+    "path": "verification/TEST-io.github.neoruaa.glasmio.glass.NavigationContactContourTest.xml",
+    "sha256": "6586e3837134736a3381ef0a81f5ce45905ce9cc7c10aab218827ffe20c8bf19"
+  },
+  "verification/TEST-io.github.neoruaa.glasmio.glass.NavigationGlassHdrContractTest.xml": {
+    "path": "verification/TEST-io.github.neoruaa.glasmio.glass.NavigationGlassHdrContractTest.xml",
+    "sha256": "ff190fdcf7f52d9d406df1f1d5801fe6a5f90af43acf4d0ba518f8dd5f5ef882"
+  },
+  "verification/TEST-io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest.xml": {
+    "path": "verification/TEST-io.github.neoruaa.glasmio.glass.NavigationIndicatorLensTest.xml",
+    "sha256": "03f735fb40185c200ee5e4a5859513997f8f0f5c183f54face588245b20a54f6"
+  },
+  "verification/TEST-io.github.neoruaa.glasmio.glass.render.RuntimeShaderPoolTest.xml": {
+    "path": "verification/TEST-io.github.neoruaa.glasmio.glass.render.RuntimeShaderPoolTest.xml",
+    "sha256": "737b876e83b051d8295161247e7cb1967ad91632e85849d97761f4fce16f3b1a"
+  },
+  "verification/TEST-io.github.neoruaa.glasmio.ui.MenuPanelMotionTest.xml": {
+    "path": "verification/TEST-io.github.neoruaa.glasmio.ui.MenuPanelMotionTest.xml",
+    "sha256": "c8f9c0b56e3d8179443a394e6ed0925c2e35c1c0ce9afced5d7ca126d6caea07"
+  },
+  "verification/TEST-io.github.neoruaa.glasmio.ui.NavigationTabMotionTest.xml": {
+    "path": "verification/TEST-io.github.neoruaa.glasmio.ui.NavigationTabMotionTest.xml",
+    "sha256": "209870ddae6892f9fb3b9a62f1b8cedfa078922e66a3a43ea95754cc0a5a9c64"
+  },
+  "verification/TEST-io.github.neoruaa.glasmio.ui.SliderScaleTest.xml": {
+    "path": "verification/TEST-io.github.neoruaa.glasmio.ui.SliderScaleTest.xml",
+    "sha256": "9c6e06fe9daf3eefcba9c9e20ba96ad66c0c76d8400972b17c5639d4aa7d6ccd"
+  },
+  "verification/rim/pixelcheck.json": {
+    "path": "verification/rim/pixelcheck.json",
+    "sha256": "579ba44a5149d0c8799289c87fc4f616f724a915e8cb1db5ef197648a8590b78"
+  },
+  "verification/rim/shader.log": {
+    "path": "verification/rim/shader.log",
+    "sha256": "b713c9e7f0c72f3e51bac0e4cd15a26bf3896ed8c9ecbd4a353dcc99318a1630"
+  },
+  "verification/rim/RimCheck.java": {
+    "path": "verification/rim/RimCheck.java",
+    "sha256": "64bb57e7d55208ba8da736dbae24d9d8479e811f5ce3e8a973e5430866213b93"
+  },
+  "verification/rim/pixelcheck.py": {
+    "path": "verification/rim/pixelcheck.py",
+    "sha256": "0326e3e5992d4751570ed386a3237e6631b214dd0f01e97b93bd35bc2553ed71"
+  },
+  "verification/rim/rim-0-reference.png": {
+    "path": "verification/rim/rim-0-reference.png",
+    "sha256": "2958302af837c6cf6becdf256c9fde1da1a4f60d4654bf54f947b9d92766d663"
+  },
+  "verification/rim/rim-0-clear.png": {
+    "path": "verification/rim/rim-0-clear.png",
+    "sha256": "a10bf0959c7b349a0cfff9d186957ebf3875a81aa9ff67843dc5a8f92eb917c0"
+  },
+  "verification/rim/rim-0-dark.png": {
+    "path": "verification/rim/rim-0-dark.png",
+    "sha256": "e9dec2c73fd5acf55bd4aa4c7b4fe9948b84cffa40ba6424c69d9546851ac559"
+  },
+  "verification/rim/rim-48-reference.png": {
+    "path": "verification/rim/rim-48-reference.png",
+    "sha256": "ec4e6aa17164efa9ff83fc4c97af952af6974ea8128262f6549cbf3fa534ebfe"
+  },
+  "verification/rim/rim-48-clear.png": {
+    "path": "verification/rim/rim-48-clear.png",
+    "sha256": "a936f8f731e026eb47169d59accf6cff7984f2a2c5661603deff8a069c1fc101"
+  },
+  "verification/rim/rim-48-dark.png": {
+    "path": "verification/rim/rim-48-dark.png",
+    "sha256": "a73f64d4ea73505312ea506796904be9e65e77bf0728644143f12e6ad5267be3"
+  },
+  "verification/rim/rim-82-reference.png": {
+    "path": "verification/rim/rim-82-reference.png",
+    "sha256": "600d7231fc01c737c738de5ad89a68dc5eb829054e8448893a47cc8e9c33cdbb"
+  },
+  "verification/rim/rim-82-clear.png": {
+    "path": "verification/rim/rim-82-clear.png",
+    "sha256": "26493b7159f47cfbd98e9bcacd419329973a5ffd5f99be39dfdcd8210d3ac2f9"
+  },
+  "verification/rim/rim-82-dark.png": {
+    "path": "verification/rim/rim-82-dark.png",
+    "sha256": "a696c2c8348b24fbb40cf211fcfdfd3d4294d4213cfb538f6e1588befee92a2c"
+  },
+  "verification/rim/rim-108-reference.png": {
+    "path": "verification/rim/rim-108-reference.png",
+    "sha256": "5d58a2117af77bcdac1fe8d74a2e7203547c68f13b0f0b9f1bf9de5b378cbe22"
+  },
+  "verification/rim/rim-108-clear.png": {
+    "path": "verification/rim/rim-108-clear.png",
+    "sha256": "b5a94b58e910e508c4f7f37fbd1ba58024c93852f6365ff6dceb37718e0dd74d"
+  },
+  "verification/rim/rim-108-dark.png": {
+    "path": "verification/rim/rim-108-dark.png",
+    "sha256": "548d70da27af39476ffc7fd26de848354138b5cc12866f658be930774345661a"
+  },
+  "verification/Glasmio.json": {
+    "path": "verification/Glasmio.json",
+    "sha256": "c8f0565a6cd550165b0997e801575cc3eb1bf66cb2c9f2c3510302860acfd8b8"
+  },
+  "verification/unsigned.txt": {
+    "path": "verification/unsigned.txt",
+    "sha256": "3ca484db992cf0af53ed1bbd3fcd3d16b0f9e936a2d211b3e50d193819776f0c"
+  }
+}

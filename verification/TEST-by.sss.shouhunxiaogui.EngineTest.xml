@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="by.sss.shouhunxiaogui.EngineTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:19:54.096Z" hostname="localhost" time="2.163">
+  <properties/>
+  <testcase name="exactAndSplit" classname="by.sss.shouhunxiaogui.EngineTest" time="0.92"/>
+  <testcase name="scenes" classname="by.sss.shouhunxiaogui.EngineTest" time="0.037"/>
+  <testcase name="completion" classname="by.sss.shouhunxiaogui.EngineTest" time="0.237"/>
+  <testcase name="attachedWords" classname="by.sss.shouhunxiaogui.EngineTest" time="0.103"/>
+  <testcase name="rapid" classname="by.sss.shouhunxiaogui.EngineTest" time="0.585"/>
+  <testcase name="habitualSuggestions" classname="by.sss.shouhunxiaogui.EngineTest" time="0.099"/>
+  <testcase name="contextual" classname="by.sss.shouhunxiaogui.EngineTest" time="0.107"/>
+  <testcase name="personalization" classname="by.sss.shouhunxiaogui.EngineTest" time="0.07"/>
+  <system-out><![CDATA[n [你, 那, 呢, 能, 您, n]
+nihao [你好, 拟好, 你好吗, 你好世界, 你好啊, nihao]
+zhongguo [中国, 种过, 中过, 中果, 种果, zhongguo]
+nihaozhongguo [你好中国, 你好, 你, 泥, 尼, nihaozhongguo]
+woaini [我爱你, 我爱你吗, 我爱你再见, 我爱你宝, 我爱你中国, woaini]
+jintiantianqihenhao [今天天气很好, 今天天气, 今天, 今, 进, jintiantianqihenhao]
+yinhang [银行, 引航, 引吭, 银行业, 银行卡, yinhang]
+chongqing [重庆, 崇庆, 虫情, 充气, 重启, chongqing]
+nh [你好, 女孩, 你会, 你回, 男孩, nh]
+sns [说你是, 是你说, 遂宁市, 是女生, 是女神, sns]
+a 51 [啊, 阿, 嗄, 锕, 呵, a]
+b 86 [吧, 被, 不, 把, 并, b]
+c 86 [才, 吃, 错, 从, 出, c]
+d 86 [大, 的, 地, 掉, 都, d]
+e 86 [鄂, 俄, 恶, 额, 饿, e]
+f 64 [发, 分, 副, 法, 非, f]
+g 86 [该, 个, 国, 给, 过, g]
+h 67 [好, 和, 会, 还, 号, h]
+i 13 [一, 以, 因, 已, 应, i]
+j 83 [几, 见, 今, 就, 及, j]
+k 86 [可, 看, 开, 快, 科, k]
+l 86 [了, 里, 绿, 来, 两, l]
+m 86 [吗, 没, 们, 米, 明, m]
+n 74 [你, 那, 呢, 能, 您, n]
+o 35 [哦, 噢, 喔, 嚄, 藕, o]
+p 86 [派, 平, 跑, 拍, 怕, p]
+q 83 [起, 请, 去, 其, 前, q]
+r 83 [人, 日, 如, 让, 任, r]
+s 67 [是, 说, 上, 时, 使, s]
+t 86 [他, 天, 她, 听, 它, t]
+u 9 [五, 与, 于, 无, 鱼, u]
+v 16 [绿, 女, 率, 略, 旅, v]
+w 55 [我, 为, 玩, 五, 问, w]
+x 82 [西, 先, 想, 谢, 行, x]
+y 86 [要, 也, 一, 有, 与, y]
+z 67 [在, 这, 中, 怎, 着, z]
+ni 86 [你, 泥, 尼, 拟, 逆, ni]
+nih 106 [你好, 你好吗, 你好世界, 你会, 你回, nih]
+niha 106 [你哈, 你好, 你好吗, 你好世界, 你好啊, niha]
+zh 86 [只会, 最后, 之后, 综合, 最好, zh]
+zho 41 [中国, 中国人, 中文, 中国人民, 中文输入法, zho]
+wo 86 [我, 握, 窝, 卧, 斡, wo]
+woa 102 [我啊, 我爱, 我爱你, 我爱中国, 我按, woa]
+xie 106 [谢, 些, 写, 斜, 歇, xie]
+300 lookups p50=906 us p95=7489 us
+你 -> [好, 在, 吃饭, 现在, 只, 啊]
+你好 -> [呀, 吗, 世界, 很高兴, 有, 很高兴认识]
+今天 -> [天气, 晚上, 是, 有空, 下午, 有空吗]
+中国 -> [人, 人民, 文化, 市场, 政府, 共产党]
+我今天 -> [天气, 晚上, 是, 早上, 把, 有空]
+今天天气很好 -> [适合, 我们, 要不要, 适合出去, 我们出去, 要不要一起]
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

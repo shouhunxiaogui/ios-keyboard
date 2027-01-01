@@ -1,0 +1,194 @@
+{
+  "app/libs/capsule-2.1.3.jar": {
+    "bytes": 91611,
+    "sha256": "0f1ad955114f0db15166fe22d184eac6c5a8a69fddbd099f56ee26cc4104fcb8"
+  },
+  "app/libs/jna.aar": {
+    "bytes": 522677,
+    "sha256": "7f053e3ec99e14dd71259c82c1c8a02738d64a13c31226b2acc170f3060951e0"
+  },
+  "app/libs/remix.jar": {
+    "bytes": 16424,
+    "sha256": "eda29335e1c92fbe72737e08ffc7d8fd2908aac49f58d5903fe0147f54bf99fe"
+  },
+  "app/libs/shapes-android-1.2.1.jar": {
+    "bytes": 46688,
+    "sha256": "af89ff7901b36b8fddb1f891fd94384176130ed78295b2f1c7b4d9f08b30c18c"
+  },
+  "app/libs/vosk.aar": {
+    "bytes": 13472638,
+    "sha256": "ab2f8b91ac8051561aa325546b35fed9a68b36b8121bac5c6fb927525c4adfad"
+  },
+  "app/src/main/assets/emoji.tsv": {
+    "bytes": 280047,
+    "sha256": "94adbc7d5c3ed4720cfb43a4e5bc85a258b73f982bc59e1ecdfecf65de9db592"
+  },
+  "app/src/main/assets/ice.lex": {
+    "bytes": 69268818,
+    "sha256": "c313eca8d4cbd5d1ada302a2a04613acac404ab2234b379a03fbd7d3b44b0d92"
+  },
+  "app/src/main/assets/nine.lex": {
+    "bytes": 31552139,
+    "sha256": "69b8894b48fdf622233d094b41728a20ef0de7f601ac2986b515b61fcf8f9e93"
+  },
+  "app/src/main/assets/pinyin.bin": {
+    "bytes": 3047046,
+    "sha256": "8a0f45004110a655762024ec697ae7480b402dd0a1da1fb153be725989cb3bdc"
+  },
+  "app/src/main/assets/stroke.lex": {
+    "bytes": 3101317,
+    "sha256": "0ac004a7150ea8a1225b8e9501a32f052a7a9ada5f36de21a29d4d2731e3a07b"
+  },
+  "app/src/main/assets/swipe_words.txt": {
+    "bytes": 372660,
+    "sha256": "12fd93c39aca1547c7f45f0385f7c467934e2528b90c1bba112a5da0291537cf"
+  },
+  "app/src/main/assets/swipe_words_zh.txt": {
+    "bytes": 315174,
+    "sha256": "d3e20b5d49fd31c3449390d08df67371528b6e606c062e0b61901af8fd6e8c3b"
+  },
+  "app/src/main/assets/voice/cn.zip": {
+    "bytes": 43898754,
+    "sha256": "3af8b0e7e0f835ae9d414ce5df580237a3cfb08d586c9fbbb0f7ff29ad5b14ba"
+  },
+  "app/src/main/assets/voice/en.zip": {
+    "bytes": 41205931,
+    "sha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
+  },
+  "app/src/main/assets/wetype.lex": {
+    "bytes": 41769878,
+    "sha256": "744d823a1ba2cce4f4923ca70e17c56893a6e6093b05598e8c24aca8897ee355"
+  },
+  "app/src/main/jniLibs/arm64-v8a/libglasmio_liquid_menu_sdf.so": {
+    "bytes": 388808,
+    "sha256": "a66efae876129a7c3cab47488090044dea0a14e925caece12b98a6bdbc7b3d91"
+  },
+  "app/src/main/jniLibs/armeabi-v7a/libglasmio_liquid_menu_sdf.so": {
+    "bytes": 237580,
+    "sha256": "4808f4fd12c6c1fb0252e6461b32b4048ccf0158dd1441aecf8c9178d50256fb"
+  },
+  "app/src/main/jniLibs/x86/libglasmio_liquid_menu_sdf.so": {
+    "bytes": 361300,
+    "sha256": "8b2c2fc44b7a199b5f925d536e8a141d98f4847776e366eb9e6dee5c23964170"
+  },
+  "app/src/main/jniLibs/x86_64/libglasmio_liquid_menu_sdf.so": {
+    "bytes": 377464,
+    "sha256": "2d52e8fb0057b8f48551eca1c9d14879be7f17c7b735f6d5d9372e0f0f4aeb31"
+  },
+  "app/src/main/res/drawable-nodpi/launcher_image.webp": {
+    "bytes": 234116,
+    "sha256": "016f21b49959f2bfb717c73929725fbc32be679e651e0e9700a421d7be8ef8dc"
+  },
+  "app/src/main/res/drawable-nodpi/launcher_mono.png": {
+    "bytes": 103528,
+    "sha256": "2e8871c893197a23ae0e3653775507bd51754b68399be855f0c90fafd661d9bf"
+  },
+  "app/src/main/res/drawable-nodpi/liquid_caps.png": {
+    "bytes": 38217,
+    "sha256": "1dc18ca9cf4d2260fb41c2e018b262b3e90960f1bb78610dc15917a3034fd76c"
+  },
+  "app/src/main/res/drawable-nodpi/ref_delete.png": {
+    "bytes": 1858,
+    "sha256": "9b4461cd60c1efa3e6c3aca167930879ae2d5886945fb647a7415753a182c1f2"
+  },
+  "app/src/main/res/drawable-nodpi/ref_down.png": {
+    "bytes": 680,
+    "sha256": "a453b1e8d16cfe6461f8c80f967894c6f526b8278ffe33e917556a2fb369c9c2"
+  },
+  "app/src/main/res/drawable-nodpi/ref_emoji.png": {
+    "bytes": 2486,
+    "sha256": "b0634136cc0658d3a293f3f00586dfdd444b256d371ca2c32ea98eca8b0088d8"
+  },
+  "app/src/main/res/drawable-nodpi/ref_globe.png": {
+    "bytes": 4738,
+    "sha256": "9690363cac84d4908f1883fd2cc03ecb95baad8d975b678dd7bc34306dbf4a4d"
+  },
+  "app/src/main/res/drawable-nodpi/ref_keycaps.png": {
+    "bytes": 34228,
+    "sha256": "a0d1aba146788f9671378f234dd5ba4ec113edabf5df1a552475ce22e7e90ae8"
+  },
+  "app/src/main/res/drawable-nodpi/ref_mic.png": {
+    "bytes": 2184,
+    "sha256": "40f63933c390d6191afbf014b258ecd2fc2fce45336330be260c759816cac027"
+  },
+  "app/src/main/res/drawable-nodpi/ref_shift.png": {
+    "bytes": 1081,
+    "sha256": "310ccc9b3859604689ef617b7615411dcbd235c1616fd8bf4a1468d408ed8562"
+  },
+  "app/src/main/res/drawable-nodpi/settings_wallpaper.webp": {
+    "bytes": 74798,
+    "sha256": "8efcdac4550e9723cef122ee8bd4499c45242e423f6cfa291086710bf9f59177"
+  },
+  "app/src/main/res/mipmap-hdpi/ic_launcher.webp": {
+    "bytes": 6858,
+    "sha256": "8894f77f7a4b32b017921ed26060ed02aa7322faab41b9cd591dcabcdf907138"
+  },
+  "app/src/main/res/mipmap-hdpi/ic_launcher_round.webp": {
+    "bytes": 6672,
+    "sha256": "a999a17344f4570e82f9de8855ad3ea387964e37128597d8daf22f3a9c49035d"
+  },
+  "app/src/main/res/mipmap-mdpi/ic_launcher.webp": {
+    "bytes": 3676,
+    "sha256": "8b6da972abb43eb084b74cd098af0aa957357c2ef81ef67e286f45004c3a70fb"
+  },
+  "app/src/main/res/mipmap-mdpi/ic_launcher_round.webp": {
+    "bytes": 3742,
+    "sha256": "6bb52ff361b99da61b15d32a4e5550d7451c3a889cb489d9e84072375cb1b645"
+  },
+  "app/src/main/res/mipmap-xhdpi/ic_launcher.webp": {
+    "bytes": 11350,
+    "sha256": "10c31554c087b3e665a44a4cf09f310e9fdeb08ba1d84894ab4049856cbfd71e"
+  },
+  "app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp": {
+    "bytes": 10924,
+    "sha256": "570dd3f2d1095c26c8976ff0ce469b9b1afae872f959b2c3330f6125a0d3c0aa"
+  },
+  "app/src/main/res/mipmap-xxhdpi/ic_launcher.webp": {
+    "bytes": 23420,
+    "sha256": "7e4962a4e042d9598defabdd44e7194fb35903a72f4f07a423d0ee8e738ab84f"
+  },
+  "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp": {
+    "bytes": 20382,
+    "sha256": "e13160f4319e448ba3f776abbda3068c732b21b99c3cf2d23f8e387ea076456f"
+  },
+  "app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp": {
+    "bytes": 37838,
+    "sha256": "781320e377166d48f6c421d9ad2b6fc9a982845fb9b78a1aa993dec67e9c9b6e"
+  },
+  "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp": {
+    "bytes": 32420,
+    "sha256": "b8a61f72575032894e0cb9b714e2df6c735011505dfbace6c53102d40261d255"
+  },
+  "app/src/main/res/raw/action.wav": {
+    "bytes": 11342,
+    "sha256": "1d2f7eba6035c13b626562344f14b49a4b0389c2472de7a01b2b505958c38444"
+  },
+  "app/src/main/res/raw/erase.wav": {
+    "bytes": 11342,
+    "sha256": "9558c5aff1d187586d4ee3984592dc4f857f80648c9989174e0548eb361bfdcd"
+  },
+  "app/src/main/res/raw/letter.wav": {
+    "bytes": 11342,
+    "sha256": "e8fc74254f2ba497ba940def25051833df028442bff9fbc3bac00da8ac1f6c35"
+  },
+  "app/src/main/res/raw/listen_off.wav": {
+    "bytes": 37740,
+    "sha256": "3855d82edeaa7a8ab3418cff4f39e7776b5893f1b749007cb52e8d477bbb62a1"
+  },
+  "app/src/main/res/raw/listen_on.wav": {
+    "bytes": 40120,
+    "sha256": "5eb2fb2f6846d59d2a5b96303e831fd28dda862ae7d318a92f399c298ca43061"
+  },
+  "app/src/main/res/raw/mode.wav": {
+    "bytes": 11342,
+    "sha256": "1d2f7eba6035c13b626562344f14b49a4b0389c2472de7a01b2b505958c38444"
+  },
+  "dictionary-source/base.dict.yaml": {
+    "bytes": 16609293,
+    "sha256": "e8e00d7c55c0e3df7487e2750595d8c0c6ad50fff70297c6c3a345595928eae8"
+  },
+  "dictionary-source/stroke.dict.yaml": {
+    "bytes": 3396330,
+    "sha256": "b3e93dce89c185f45c3d6e189b86b3a8626913352cc85e1094c786579a665791"
+  }
+}

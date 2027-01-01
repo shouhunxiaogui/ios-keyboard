@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.neoruaa.glasmio.ui.NavigationTabMotionTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:20:26.116Z" hostname="localhost" time="0.08">
+  <properties/>
+  <testcase name="centerAndWidthUseSeparateSpringsAndRetainVelocityOnRelease" classname="io.github.neoruaa.glasmio.ui.NavigationTabMotionTest" time="0.042"/>
+  <testcase name="movementStretchesAndRecoilsInBothDirections" classname="io.github.neoruaa.glasmio.ui.NavigationTabMotionTest" time="0.008"/>
+  <testcase name="segmentIndicatorTracksFreelyBetweenCentersAndResistsBothEdges" classname="io.github.neoruaa.glasmio.ui.NavigationTabMotionTest" time="0.02"/>
+  <testcase name="lensRemainsLiftedUntilItCatchesUpAndSurvivesAnInterruptedRelease" classname="io.github.neoruaa.glasmio.ui.NavigationTabMotionTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

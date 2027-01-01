@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.neoruaa.glasmio.glass.NavigationGlassHdrContractTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:20:21.512Z" hostname="localhost" time="0.227">
+  <properties/>
+  <testcase name="morphFieldSeparatesBoundaryHighlightNormalFromOvalRefractionNormal" classname="io.github.neoruaa.glasmio.glass.NavigationGlassHdrContractTest" time="0.035"/>
+  <testcase name="layerHeadroomTrackerRecoversAfterHeadroomDropOrWindowResume" classname="io.github.neoruaa.glasmio.glass.NavigationGlassHdrContractTest" time="0.014"/>
+  <testcase name="layerHeadroomTrackerSettlesForModerateHeadroomPanelsAndSdrToHdrToggle" classname="io.github.neoruaa.glasmio.glass.NavigationGlassHdrContractTest" time="0.001"/>
+  <testcase name="outerRefractionUnpremultipliesAndPreservesOpaqueAlpha" classname="io.github.neoruaa.glasmio.glass.NavigationGlassHdrContractTest" time="0.001"/>
+  <testcase name="layerHeadroomTrackerRecreatesAcrossRampAndAvoidsSteadyStateThrash" classname="io.github.neoruaa.glasmio.glass.NavigationGlassHdrContractTest" time="0.006"/>
+  <testcase name="retainedManagedCompletionProgramRemainsPoolable" classname="io.github.neoruaa.glasmio.glass.NavigationGlassHdrContractTest" time="0.168"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" tests="70" skipped="0" failures="0" errors="0" timestamp="2027-01-01T04:20:03.749Z" hostname="localhost" time="17.644">
+  <properties/>
+  <testcase name="nativeRoundedSamplerPreservesRawOverrounding" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.041"/>
+  <testcase name="backHistoryCanRetargetAnAncestorOrDismissWithoutTheOriginalSurface" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.006"/>
+  <testcase name="contentResizingRetargetsLiveAndSettledMenusWithoutReplayingOptics" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.029"/>
+  <testcase name="overroundedOpeningFramesKeepRoundEndsOnEitherAxis" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.017"/>
+  <testcase name="growingMenuCaptureRetainsTheAnchorsNativeMipGrid" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="distanceFieldKeepsOneContinuousSkinThroughOpeningAndReversal" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="16.648"/>
+  <testcase name="oscillatorAndTimelineAreIndependentOfFrameSubdivision" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="settledReturnUsesTheLatestPreviewWhileInterruptedReturnKeepsItsPosition" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="glassMenuReturnKeepsPanelAndAnchorInsideBothEdges" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.052"/>
+  <testcase name="parallelEnvelopesContractBeforeTheyFormTheMenu" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="dismissingTheStackUsesTheVisibleRootAndLeavesTheReturningButtonUnscaled" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="wideCapsuleKeepsBothIndependentShapesDuringTheHandoff" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.034"/>
+  <testcase name="gaussianFieldReusesGrowthCapacityAndReleasesInactiveBuffers" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.014"/>
+  <testcase name="plainPreviewStartsWithAnUndisplacedLensAndKeepsBothChannelsOnReversal" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="absorptionRoundsTheMenuBeforeItReturnsToTheCapsule" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="sharedPlateUsesTheContinuingPreviewInBothDirections" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="equalAreaReusesTheVisiblePortalOnlyWhenInterrupted" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="retargetingPreservesTheLiveGeometryAndMomentum" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="nativeUIKitGeometryKeepsTheThroughPreviewAndLargestAxisScale" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="closingWithoutAButtonReturnsToOriginalButton" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="timelineChecksTheQueueFromTimerInstallationIndependentlyOfDisplayRefresh" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="singleLobeReflectionsMatchTheFullContinuousContour" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.007"/>
+  <testcase name="viewportClampingDoesNotReverseTheReboundFromTheResolvedOpeningEdge" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="tallMenuRevealsRowsAtTheirWidthScaleFromTheTopOfThePanel" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.014"/>
+  <testcase name="nativeUnionKeepsParallelEdgesAndBlendsFacingNormals" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="restingMenuCornerTangentsAndCurvatureDoNotDependOnMenuHeight" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.014"/>
+  <testcase name="newlyCreatedPortalsUseThePreviewAndAnInterruptedPortalUsesItsLiveSize" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="equalAreaDismissalAfterRestCreatesTwoNewPortals" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="closingContourFollowsOneTrajectoryThroughTheRestingAnchor" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="toolbarBackUsesTheEdgeAnchorWhileThePanelExpands" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="sourceOwnsBothHandoffFramesAndYieldsToTheGlassDuringTravel" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="nativeAbsorptionRestoresTheSourceWithTheMainAbsorbSpring" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="widerButtonCanBeTheLargerLayerEvenWhenItIsShorterThanTheMenu" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="leftToolbarMenusOpenFromTheSameTriggerPositionThroughDifferentPressedSurfaces" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="tallHistoryPanelKeepsTheButtonConnectedThroughoutTheJoin" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.059"/>
+  <testcase name="sharedToolbarReturnFollowsEachTriggerWhileThePlateRestores" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.005"/>
+  <testcase name="toolbarReturnShrinksBeforeCrossingTheWindowEdge" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.009"/>
+  <testcase name="unconfiguredTextAndImageSourcesStartWithTheirOwnUnroundedBounds" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.002"/>
+  <testcase name="shortMenuContractsAlongBothAxesWithItsTravel" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="wideButtonPhysicalWidthPeaksAfterThePanelOnReturn" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.004"/>
+  <testcase name="interruptedEqualAreaTransferKeepsTheRetiringButtonOnItsOriginalLayer" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="glassJoinFollowsTheFilteredEdgeThroughAReentrantCurve" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.007"/>
+  <testcase name="prominentButtonKeepsTheSharpAndSmoothMaterialGroupsSeparate" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.026"/>
+  <testcase name="nonCoaxialReactionFieldKeepsItsLobesAndDetachedDotsWithoutFillingTheAllocation" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.078"/>
+  <testcase name="backgroundRefractionBelongsToTheReceivingMaterialNotTheForegroundLens" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.007"/>
+  <testcase name="morphCentersTolerateIndependentRoundingAndOversizedAnchors" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.021"/>
+  <testcase name="glassButtonRestoresItsOwnRefractionFromTheNeutralBackdrop" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.002"/>
+  <testcase name="liquidCoverageRemainsStableAcrossRightAndBottomTextureGridBoundaries" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.009"/>
+  <testcase name="pivotUsesTheInsetRectangleBeforeRoundingTheBaseOrigin" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.002"/>
+  <testcase name="centeredMenuDoesNotInventVerticalTravelOnDismissal" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.004"/>
+  <testcase name="displayClockDispatchesTheCornerAndKickTogetherAtTheLiveSpringState" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.009"/>
+  <testcase name="transparentPreviewContributesToTheFieldWhileItsMaterialFadesIn" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.002"/>
+  <testcase name="menuFlexRetargetAddsVelocityOnlyForChangesInDestination" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="materialAndForegroundUseTheSameContourWithDifferentNormals" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.008"/>
+  <testcase name="nativeElementCornersStayCircularWhenTheMenuAspectRatioChanges" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.003"/>
+  <testcase name="reversalDuringResizePreservesPortalMagnification" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.003"/>
+  <testcase name="plainButtonChangesAxisWithTheEjectCorrection" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.003"/>
+  <testcase name="menuJoinUsesFilteredContoursOnOpeningAndReturn" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="closingListFitsTheTriggerPreviewEvenWhenThePlateContainsOtherButtons" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="disabledSystemAnimationsFinishBothMenuHandoffsOnTheFirstFrame" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.029"/>
+  <testcase name="wideButtonRestoresLocalBoundsAndScaleTogetherAndCanReopenMidReturn" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.003"/>
+  <testcase name="cachedContourPreservesSubpixelRootsAcrossOvershootAndReversal" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.386"/>
+  <testcase name="tallMenuCornersFollowTheOpticalFieldBetweenSamples" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="restingMenuStraightSegmentsStayInsideTheirOwnUnequallySpacedChords" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.015"/>
+  <testcase name="skippedDisplayCallbackDoesNotDeferAnAlreadyCommittedCorrection" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="returningPreviewHasItsOwnKickAndTheLensFollowsTheReceivingLayer" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.001"/>
+  <testcase name="shortMenuMatchesBothUIKitPresentationLayersOnEjectAndAbsorb" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="plainIconAndMenuKeepTheirOwnClipsThroughoutTheReturn" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="nativeThroughPreviewRemainsIndependentOfTheFusedSource" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <testcase name="fractionalToolbarButtonRestoresItsOwnBoundsAtTheAlignedPanelLanding" classname="io.github.neoruaa.glasmio.glass.LiquidMenuMorphMotionTest" time="0.0"/>
+  <system-out><![CDATA[Liquid contour: 68934 / 161280 field evaluations; max error 0.031274367 px
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
